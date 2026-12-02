@@ -1,0 +1,121 @@
+[
+  {
+    "section": "intro",
+    "window": 1,
+    "index": 0,
+    "reference": "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\neutral_closed-1280x720.png",
+    "sha256": "42a6bdb6e659f0d18408baa2e6e0fae8665d301b83a800195b748c7fed9e13a1"
+  },
+  {
+    "section": "intro",
+    "window": 2,
+    "index": 1,
+    "reference": "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\small_speaking-1280x720.png",
+    "sha256": "6fd784e1b5c5ee53452b01b2803500c7769e887212520e142026d6b62c43f7ac"
+  },
+  {
+    "section": "intro",
+    "window": 3,
+    "index": 2,
+    "reference": "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\closed_smile-1280x720.png",
+    "sha256": "33497b125a6ccffc94713a1ae1deb2a4976fb18073a2556542ef51e830cc6710"
+  },
+  {
+    "section": "intro",
+    "window": 4,
+    "index": 3,
+    "reference": "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\neutral_closed-1280x720.png",
+    "sha256": "42a6bdb6e659f0d18408baa2e6e0fae8665d301b83a800195b748c7fed9e13a1"
+  },
+  {
+    "section": "intro",
+    "window": 5,
+    "index": 3,
+    "reference": "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\neutral_closed-1280x720.png",
+    "sha256": "42a6bdb6e659f0d18408baa2e6e0fae8665d301b83a800195b748c7fed9e13a1"
+  },
+  {
+    "section": "intro",
+    "window": 6,
+    "index": 3,
+    "reference": "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\neutral_closed-1280x720.png",
+    "sha256": "42a6bdb6e659f0d18408baa2e6e0fae8665d301b83a800195b748c7fed9e13a1"
+  },
+  {
+    "section": "intro",
+    "window": 7,
+    "index": 3,
+    "reference": "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\neutral_closed-1280x720.png",
+    "sha256": "42a6bdb6e659f0d18408baa2e6e0fae8665d301b83a800195b748c7fed9e13a1"
+  },
+  {
+    "section": "intro",
+    "window": 8,
+    "index": 3,
+    "reference": "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\neutral_closed-1280x720.png",
+    "sha256": "42a6bdb6e659f0d18408baa2e6e0fae8665d301b83a800195b748c7fed9e13a1"
+  },
+  {
+    "section": "intro",
+    "window": 9,
+    "index": 3,
+    "reference": "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\neutral_closed-1280x720.png",
+    "sha256": "42a6bdb6e659f0d18408baa2e6e0fae8665d301b83a800195b748c7fed9e13a1"
+  },
+  {
+    "section": "intro",
+    "window": 10,
+    "index": 3,
+    "reference": "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\neutral_closed-1280x720.png",
+    "sha256": "42a6bdb6e659f0d18408baa2e6e0fae8665d301b83a800195b748c7fed9e13a1"
+  },
+  {
+    "section": "intro",
+    "window": 11,
+    "index": 3,
+    "reference": "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\neutral_closed-1280x720.png",
+    "sha256": "42a6bdb6e659f0d18408baa2e6e0fae8665d301b83a800195b748c7fed9e13a1"
+  },
+  {
+    "section": "outro",
+    "window": 1,
+    "index": 0,
+    "reference": "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\neutral_closed-1280x720.png",
+    "sha256": "42a6bdb6e659f0d18408baa2e6e0fae8665d301b83a800195b748c7fed9e13a1"
+  },
+  {
+    "section": "outro",
+    "window": 2,
+    "index": 1,
+    "reference": "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\small_speaking-1280x720.png",
+    "sha256": "6fd784e1b5c5ee53452b01b2803500c7769e887212520e142026d6b62c43f7ac"
+  },
+  {
+    "section": "outro",
+    "window": 3,
+    "index": 2,
+    "reference": "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\closed_smile-1280x720.png",
+    "sha256": "33497b125a6ccffc94713a1ae1deb2a4976fb18073a2556542ef51e830cc6710"
+  },
+  {
+    "section": "outro",
+    "window": 4,
+    "index": 3,
+    "reference": "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\neutral_closed-1280x720.png",
+    "sha256": "42a6bdb6e659f0d18408baa2e6e0fae8665d301b83a800195b748c7fed9e13a1"
+  },
+  {
+    "section": "outro",
+    "window": 5,
+    "index": 3,
+    "reference": "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\neutral_closed-1280x720.png",
+    "sha256": "42a6bdb6e659f0d18408baa2e6e0fae8665d301b83a800195b748c7fed9e13a1"
+  },
+  {
+    "section": "outro",
+    "window": 6,
+    "index": 3,
+    "reference": "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\neutral_closed-1280x720.png",
+    "sha256": "42a6bdb6e659f0d18408baa2e6e0fae8665d301b83a800195b748c7fed9e13a1"
+  }
+]

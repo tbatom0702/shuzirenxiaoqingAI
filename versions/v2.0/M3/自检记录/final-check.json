@@ -1,0 +1,23 @@
+{
+  "technical_status": "PASSED",
+  "video": "D:\\数字人AI\\V2.0制作\\Codex开场结尾试样_M3_20261202\\小青_Codex_M3_中景开场与格纸正文_demo.mp4",
+  "sha256": "9b8e5a0b64788d63511dd10418dc5130edcd4cfb36a78e75d958c9feb24968c5",
+  "frames": 1354,
+  "duration": 54.16,
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 25,
+  "black_frames": [],
+  "face_detected": 1354,
+  "face_missing": [],
+  "reference_cosine": {
+    "mean": 0.6778618359231174,
+    "min": 0.41998934745788574
+  },
+  "long_eye_closure_candidates": [],
+  "models_downloaded": 0,
+  "manual_review": "completed_sampling_see_manual_review",
+  "limits": "自动检查覆盖全部导出帧；人脸特征余弦不是相似百分比，不能证明逐帧皮肤细节与原照完全一致。低眼睑开合候选可能是眯眼或低头，需人工判读。动态转场仍需人工复核。"
+}

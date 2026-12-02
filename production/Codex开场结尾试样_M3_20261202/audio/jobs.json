@@ -1,0 +1,14 @@
+[
+  {
+    "label": "intro",
+    "audio": "D:\\数字人AI\\V2.0制作\\Codex开场结尾试样_M3_20261202\\audio\\intro.wav",
+    "seconds": 29.2,
+    "frames": 730
+  },
+  {
+    "label": "outro",
+    "audio": "D:\\数字人AI\\V2.0制作\\Codex开场结尾试样_M3_20261202\\audio\\outro.wav",
+    "seconds": 15.36,
+    "frames": 384
+  }
+]

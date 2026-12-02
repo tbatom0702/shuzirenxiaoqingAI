@@ -1,0 +1,23 @@
+{
+  "technical_status": "PASSED",
+  "video": "D:\\数字人AI\\V2.0制作\\Codex可读性试样_M4_20261202\\小青_Codex_M4_可读性优化_demo.mp4",
+  "sha256": "fda3178208c64bcefae3955738c7a6fe7d6eacbbdc668ab4efecf97c455acafa",
+  "frames": 1092,
+  "duration": 43.68,
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 25,
+  "black_frames": [],
+  "face_detected": 1092,
+  "face_missing": [],
+  "reference_cosine": {
+    "mean": 0.6824430359643457,
+    "min": 0.4267023205757141
+  },
+  "long_eye_closure_candidates": [],
+  "models_downloaded": 0,
+  "manual_review": "completed_sampling_see_manual_review",
+  "limits": "自动检查覆盖全部导出帧；人脸特征余弦不是相似百分比，不能证明逐帧皮肤细节与原照完全一致。低眼睑开合候选可能是眯眼或低头，需人工判读。动态转场仍需人工复核。"
+}

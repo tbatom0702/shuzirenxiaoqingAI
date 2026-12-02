@@ -1,0 +1,106 @@
+{
+  "candidates": [
+    {
+      "source_seconds": 6.12,
+      "sample_seconds": 0.2,
+      "reason": "眨眼伴张口，接近句间剪辑",
+      "spoken_unit": "看完之后，你会知道基础配置该检查什么、任务需求怎么说清楚，以及它完成之后该怎么检查结果。",
+      "sampled_seconds": [
+        5.72,
+        5.8,
+        5.88,
+        5.96,
+        6.04,
+        6.12,
+        6.2,
+        6.28,
+        6.36,
+        6.44
+      ],
+      "contact": "D:\\数字人AI\\V2.0制作\\Codex局部优化试样_M4.1_20261202\\qa\\mouth-candidate-6.12s.jpg",
+      "mouth_modified": false
+    },
+    {
+      "source_seconds": 10.32,
+      "sample_seconds": 4.4,
+      "reason": "圆唇和收嘴",
+      "spoken_unit": "看完之后，你会知道基础配置该检查什么、任务需求怎么说清楚，以及它完成之后该怎么检查结果。",
+      "sampled_seconds": [
+        9.92,
+        10.0,
+        10.08,
+        10.16,
+        10.24,
+        10.32,
+        10.4,
+        10.48,
+        10.56,
+        10.64
+      ],
+      "contact": "D:\\数字人AI\\V2.0制作\\Codex局部优化试样_M4.1_20261202\\qa\\mouth-candidate-10.32s.jpg",
+      "mouth_modified": false
+    },
+    {
+      "source_seconds": 14.76,
+      "sample_seconds": 8.84,
+      "reason": "两句话之间的剪辑接点",
+      "spoken_unit": "现在，我们先从基础配置开始。",
+      "sampled_seconds": [
+        14.36,
+        14.44,
+        14.52,
+        14.6,
+        14.68,
+        14.76,
+        14.84,
+        14.92,
+        15.0,
+        15.08
+      ],
+      "contact": "D:\\数字人AI\\V2.0制作\\Codex局部优化试样_M4.1_20261202\\qa\\mouth-candidate-14.76s.jpg",
+      "mouth_modified": false
+    },
+    {
+      "source_seconds": 30.6,
+      "sample_seconds": null,
+      "reason": "结尾较大张口",
+      "spoken_unit": "先完成一个小任务，再逐步增加难度。",
+      "sampled_seconds": [
+        30.2,
+        30.28,
+        30.36,
+        30.44,
+        30.52,
+        30.6,
+        30.68,
+        30.76,
+        30.84,
+        30.92
+      ],
+      "contact": "D:\\数字人AI\\V2.0制作\\Codex局部优化试样_M4.1_20261202\\qa\\mouth-candidate-30.60s.jpg",
+      "mouth_modified": false
+    },
+    {
+      "source_seconds": 41.4,
+      "sample_seconds": null,
+      "reason": "结尾收嘴与新句开始",
+      "spoken_unit": "我是小青，我们下期见。",
+      "sampled_seconds": [
+        41.0,
+        41.08,
+        41.16,
+        41.24,
+        41.32,
+        41.4,
+        41.48,
+        41.56,
+        41.64,
+        41.72
+      ],
+      "contact": "D:\\数字人AI\\V2.0制作\\Codex局部优化试样_M4.1_20261202\\qa\\mouth-candidate-41.40s.jpg",
+      "mouth_modified": false
+    }
+  ],
+  "method": "每处前后约0.8秒、每0.08秒抽样；只对照画面与口播单元，不代表逐音素试听。",
+  "source_modified": false
+}

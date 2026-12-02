@@ -1,0 +1,14 @@
+{
+  "status": "PASSED",
+  "counts": {
+    "source_files": 918,
+    "json": 188,
+    "python": 78,
+    "text_scanned": 355
+  },
+  "errors": [],
+  "credential_pattern_hits": [],
+  "models_or_environment_uploaded": false,
+  "history_scripts_executed": false,
+  "limits": "仅哈希、格式、语法及有限凭证特征扫描；不等同于全量漏洞审计、依赖CVE验证或动态分析。"
+}

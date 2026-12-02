@@ -1,0 +1,198 @@
+[
+  {
+    "clip": "opening",
+    "source": "D:\\数字人AI\\V2.0制作\\Codex入门_D1_20261201\\people\\opening-synced.mp4",
+    "frames": 341,
+    "detected": 341,
+    "missing_frames": [],
+    "statistics": {
+      "original_cosine": {
+        "mean": 0.6903585348485851,
+        "min": 0.3859100937843323,
+        "max": 0.8521326780319214
+      },
+      "best_fourref_cosine": {
+        "mean": 0.7182237061936835,
+        "min": 0.5188102722167969,
+        "max": 0.9378623366355896
+      },
+      "neighbor_cosine": {
+        "mean": 0.9524794287345976,
+        "min": 0.7993541955947876,
+        "max": 1.0
+      },
+      "face_width_native_pixels": {
+        "mean": 131.4622967404005,
+        "min": 128.38623046875,
+        "max": 134.5439453125
+      },
+      "jaw_width": {
+        "mean": 2.1430057752167375,
+        "min": 2.0712432861328125,
+        "max": 2.253479242324829
+      },
+      "eye_width": {
+        "mean": 0.3943719936430979,
+        "min": 0.37817108631134033,
+        "max": 0.41488116979599
+      },
+      "mouth_width": {
+        "mean": 0.7509404581662846,
+        "min": 0.6320396065711975,
+        "max": 0.8422264456748962
+      },
+      "ear": {
+        "mean": 0.3234253058160855,
+        "min": 0.220996655523777,
+        "max": 0.39355719089508057
+      }
+    },
+    "original_ratios": {
+      "jaw_width": 2.1835267543792725,
+      "eye_width": 0.40315186977386475,
+      "mouth_width": 0.7784396409988403,
+      "ear": 0.3930954933166504
+    },
+    "four_refs_used": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "manual_review_pages": 15,
+    "eye_closure_candidates": [
+      {
+        "start": 1.48,
+        "duration": 0.2
+      },
+      {
+        "start": 1.72,
+        "duration": 0.2
+      },
+      {
+        "start": 3.0,
+        "duration": 0.2
+      },
+      {
+        "start": 5.0,
+        "duration": 0.28
+      },
+      {
+        "start": 5.96,
+        "duration": 0.16
+      },
+      {
+        "start": 7.48,
+        "duration": 0.24
+      },
+      {
+        "start": 8.76,
+        "duration": 0.24
+      },
+      {
+        "start": 10.12,
+        "duration": 0.6
+      },
+      {
+        "start": 12.2,
+        "duration": 0.56
+      }
+    ],
+    "long_closure_candidates": [],
+    "identity_acceptance": "等待逐页查看；不保证逐帧完全一致。"
+  },
+  {
+    "clip": "closing",
+    "source": "D:\\数字人AI\\V2.0制作\\Codex入门_D1_20261201\\people\\closing-synced.mp4",
+    "frames": 328,
+    "detected": 328,
+    "missing_frames": [],
+    "statistics": {
+      "original_cosine": {
+        "mean": 0.6797173541130089,
+        "min": 0.43197101354599,
+        "max": 0.8489582538604736
+      },
+      "best_fourref_cosine": {
+        "mean": 0.713135639705309,
+        "min": 0.5739612579345703,
+        "max": 0.9404637217521667
+      },
+      "neighbor_cosine": {
+        "mean": 0.9539511867049264,
+        "min": 0.8208869695663452,
+        "max": 1.0
+      },
+      "face_width_native_pixels": {
+        "mean": 131.82207154064645,
+        "min": 128.1220703125,
+        "max": 135.46405029296875
+      },
+      "jaw_width": {
+        "mean": 2.1327870459091374,
+        "min": 2.0446577072143555,
+        "max": 2.2427761554718018
+      },
+      "eye_width": {
+        "mean": 0.39309548459401944,
+        "min": 0.3740503489971161,
+        "max": 0.42222750186920166
+      },
+      "mouth_width": {
+        "mean": 0.7444468696669835,
+        "min": 0.6352593898773193,
+        "max": 0.8527481555938721
+      },
+      "ear": {
+        "mean": 0.3257642397202733,
+        "min": 0.22175907343626022,
+        "max": 0.3784089535474777
+      }
+    },
+    "original_ratios": {
+      "jaw_width": 2.1835267543792725,
+      "eye_width": 0.40315186977386475,
+      "mouth_width": 0.7784396409988403,
+      "ear": 0.3930954933166504
+    },
+    "four_refs_used": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "manual_review_pages": 14,
+    "eye_closure_candidates": [
+      {
+        "start": 1.52,
+        "duration": 0.16
+      },
+      {
+        "start": 3.84,
+        "duration": 0.24
+      },
+      {
+        "start": 4.92,
+        "duration": 0.36
+      },
+      {
+        "start": 6.28,
+        "duration": 0.2
+      },
+      {
+        "start": 7.36,
+        "duration": 0.2
+      },
+      {
+        "start": 8.72,
+        "duration": 0.2
+      },
+      {
+        "start": 10.32,
+        "duration": 0.36
+      }
+    ],
+    "long_closure_candidates": [],
+    "identity_acceptance": "等待逐页查看；不保证逐帧完全一致。"
+  }
+]

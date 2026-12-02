@@ -1,0 +1,62 @@
+[
+  {
+    "window": 1,
+    "reference_count_received": 4,
+    "selected_index": 0,
+    "selected_label": "neutral_closed",
+    "selected_prepared_file": "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\neutral_closed-1280x720.png",
+    "processed_reference_sha256": "42a6bdb6e659f0d18408baa2e6e0fae8665d301b83a800195b748c7fed9e13a1",
+    "processed_reference_shape": [
+      1280,
+      720
+    ],
+    "frame_num": 81,
+    "overlap_size": 1,
+    "mode": "KI"
+  },
+  {
+    "window": 2,
+    "reference_count_received": 4,
+    "selected_index": 1,
+    "selected_label": "small_speaking",
+    "selected_prepared_file": "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\small_speaking-1280x720.png",
+    "processed_reference_sha256": "6fd784e1b5c5ee53452b01b2803500c7769e887212520e142026d6b62c43f7ac",
+    "processed_reference_shape": [
+      1280,
+      720
+    ],
+    "frame_num": 81,
+    "overlap_size": 9,
+    "mode": "KI"
+  },
+  {
+    "window": 3,
+    "reference_count_received": 4,
+    "selected_index": 2,
+    "selected_label": "closed_smile",
+    "selected_prepared_file": "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\closed_smile-1280x720.png",
+    "processed_reference_sha256": "33497b125a6ccffc94713a1ae1deb2a4976fb18073a2556542ef51e830cc6710",
+    "processed_reference_shape": [
+      1280,
+      720
+    ],
+    "frame_num": 81,
+    "overlap_size": 9,
+    "mode": "KI"
+  },
+  {
+    "window": 4,
+    "reference_count_received": 4,
+    "selected_index": 3,
+    "selected_label": "soft_blink",
+    "selected_prepared_file": "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\soft_blink-1280x720.png",
+    "processed_reference_sha256": "d845173ea07b0f0e0b87138e710c4104a9d48dc2402f0b4e6c7ae61729074af9",
+    "processed_reference_shape": [
+      1280,
+      720
+    ],
+    "frame_num": 33,
+    "overlap_size": 9,
+    "mode": "KI"
+  }
+]

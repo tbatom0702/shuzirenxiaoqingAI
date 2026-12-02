@@ -1,0 +1,105 @@
+{
+  "reference": "C:\\Users\\chaow\\Desktop\\数字人小青\\温馨居家书房里的讲解时刻.png",
+  "images": [
+    {
+      "file": "00_原始定妆照_最高基准.png",
+      "label": "原始定妆照｜最高基准",
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "sha256": "70ffc10c3ebd6b500da3155c4c19b34921cb8679ab4351027c140bc326831541",
+      "source_pixel_identical": true,
+      "identity_cosine_to_source": 1.0000001192092896,
+      "eye_width_to_eye_distance": 0.40315186977386475,
+      "mouth_width_to_eye_distance": 0.7784396409988403,
+      "jaw_width_to_eye_distance": 2.1835267543792725,
+      "nose_width_to_eye_distance": 0.46912240982055664,
+      "stable_point_mean_error_after_alignment_pixels": 0.0
+    },
+    {
+      "file": "01_自然闭口.png",
+      "label": "01 自然闭口",
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "sha256": "159824bc905314e196d574b9d2062febd0c748cfa3f8311dff0afb5cd20e2575",
+      "source_pixel_identical": false,
+      "identity_cosine_to_source": 0.8921412229537964,
+      "eye_width_to_eye_distance": 0.40419355034828186,
+      "mouth_width_to_eye_distance": 0.7394489645957947,
+      "jaw_width_to_eye_distance": 2.1721160411834717,
+      "nose_width_to_eye_distance": 0.456042617559433,
+      "stable_point_mean_error_after_alignment_pixels": 0.6441178641666735
+    },
+    {
+      "file": "02_闭口微笑.png",
+      "label": "02 闭口微笑",
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "sha256": "a7818eda5ed715d66230587ea5eb93051eedf60a3fe3cafc2effc2125848b8f9",
+      "source_pixel_identical": false,
+      "identity_cosine_to_source": 0.8690423965454102,
+      "eye_width_to_eye_distance": 0.3966853618621826,
+      "mouth_width_to_eye_distance": 0.7947196364402771,
+      "jaw_width_to_eye_distance": 2.156865119934082,
+      "nose_width_to_eye_distance": 0.4629446864128113,
+      "stable_point_mean_error_after_alignment_pixels": 0.8433966444542198
+    },
+    {
+      "file": "03_轻微露齿微笑_原照.png",
+      "label": "03 轻微露齿微笑｜原照",
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "sha256": "70ffc10c3ebd6b500da3155c4c19b34921cb8679ab4351027c140bc326831541",
+      "source_pixel_identical": true,
+      "identity_cosine_to_source": 1.0000001192092896,
+      "eye_width_to_eye_distance": 0.40315186977386475,
+      "mouth_width_to_eye_distance": 0.7784396409988403,
+      "jaw_width_to_eye_distance": 2.1835267543792725,
+      "nose_width_to_eye_distance": 0.46912240982055664,
+      "stable_point_mean_error_after_alignment_pixels": 0.0
+    },
+    {
+      "file": "04_说话小幅张口.png",
+      "label": "04 说话小幅张口",
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "sha256": "8de5d04804ee1112d8d7df06e174a83ae723d98472fdf75cc63c80873749385b",
+      "source_pixel_identical": false,
+      "identity_cosine_to_source": 0.8978387713432312,
+      "eye_width_to_eye_distance": 0.4051826298236847,
+      "mouth_width_to_eye_distance": 0.7497681975364685,
+      "jaw_width_to_eye_distance": 2.192723512649536,
+      "nose_width_to_eye_distance": 0.4651518166065216,
+      "stable_point_mean_error_after_alignment_pixels": 0.8039850925514227
+    },
+    {
+      "file": "05_自然闭眼.png",
+      "label": "05 自然闭眼",
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "sha256": "3e71032844096890715ad79096ecdb8a1f874e17375aaabcee19739e3936456b",
+      "source_pixel_identical": false,
+      "identity_cosine_to_source": 0.7528696060180664,
+      "eye_width_to_eye_distance": 0.42178866267204285,
+      "mouth_width_to_eye_distance": 0.807749330997467,
+      "jaw_width_to_eye_distance": 2.2348709106445312,
+      "nose_width_to_eye_distance": 0.47044360637664795,
+      "stable_point_mean_error_after_alignment_pixels": 2.4645005840004375
+    }
+  ],
+  "checks": "六个文件均可读取、单人脸检出；原照副本与露齿微笑基准保留原文件",
+  "status": "候选初稿，尚未由用户确认为人物标准",
+  "method": "四张分别由内置image_gen直接基于原照编辑，一张表情直接复用原照；未进行模型训练或视频生成",
+  "interpretation": "特征余弦与几何点指标仅供同流程核对，不能作为相似百分比，也不能保证除表情外的像素完全不变。闭口、张口和闭眼会合理影响指标。"
+}

@@ -1,0 +1,19 @@
+{
+  "status": "PASSED",
+  "duration": 16.6,
+  "frames": 415,
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 25,
+  "black_frames": [],
+  "source_M4_unchanged": true,
+  "audio_correlation_to_M4_cut": 0.999922574638645,
+  "audio_gain_difference_dB": -0.014934033879815437,
+  "audio_note": "从原M4配音截取并重编码AAC；不是逐包相同，未重配音或变速。",
+  "face_pixels_unchanged_before_encoding": true,
+  "face_frames_compared": 395,
+  "sha256": "efd4a325b50fa8931acdda9f66e4415b58709812fad256f318af97dabd7997dc",
+  "limits": "没有重新执行身份或逐音素同步认证；人物保留检查证明文字图层未改变非转场脸部像素。"
+}

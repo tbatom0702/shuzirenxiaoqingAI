@@ -1,0 +1,9 @@
+{
+  "method": "ffmpeg loudnorm 对最终AAC音轨重新测量，取input值",
+  "integrated_lufs": -16.14,
+  "true_peak_dbtp": -1.31,
+  "loudness_range_lu": 3.5,
+  "target_integrated_lufs": -16,
+  "target_true_peak_dbtp": -1.5,
+  "note": "AAC编码后真峰值为-1.31dBTP，比-1.5目标高0.19dB，未到0dB；不声称精确达到目标。"
+}

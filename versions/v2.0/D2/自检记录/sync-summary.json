@@ -1,0 +1,324 @@
+[
+  {
+    "chapter": 2,
+    "source": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\people\\chapter-02.mp4",
+    "synced": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\people\\chapter-02-synced.mp4",
+    "before": {
+      "method": "已有SyncNet评估器、S3FD检测器和本地权重；只做评估，不修片",
+      "device": "cuda",
+      "tracks": [
+        {
+          "track": "00000.mp4",
+          "offset_frames": -2,
+          "offset_ms": -80,
+          "distance": 8.575859069824219,
+          "confidence": 7.03951358795166
+        }
+      ],
+      "mean_confidence": 7.03951358795166,
+      "mean_offset_frames": -2.0,
+      "project_experience_gate": "confidence>=5且|offset|<=1帧；此经验线不是人物身份或视觉自然度认证",
+      "automatic_sync_gate_pass": false,
+      "models_downloaded": 0,
+      "work_directory": "D:\\xq_sync_20261201_6",
+      "limits": "分数受分辨率、发音与裁切影响；通过同步线不能证明脸部像原照或表情自然。"
+    },
+    "video_shift_frames": 2,
+    "after": {
+      "method": "已有SyncNet评估器、S3FD检测器和本地权重；只做评估，不修片",
+      "device": "cuda",
+      "tracks": [
+        {
+          "track": "00000.mp4",
+          "offset_frames": 0,
+          "offset_ms": 0,
+          "distance": 8.579026222229004,
+          "confidence": 7.045472145080566
+        }
+      ],
+      "mean_confidence": 7.045472145080566,
+      "mean_offset_frames": 0.0,
+      "project_experience_gate": "confidence>=5且|offset|<=1帧；此经验线不是人物身份或视觉自然度认证",
+      "automatic_sync_gate_pass": true,
+      "models_downloaded": 0,
+      "work_directory": "D:\\xq_sync_20261201_7",
+      "limits": "分数受分辨率、发音与裁切影响；通过同步线不能证明脸部像原照或表情自然。"
+    }
+  },
+  {
+    "chapter": 3,
+    "source": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\people\\chapter-03.mp4",
+    "synced": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\people\\chapter-03-synced.mp4",
+    "before": {
+      "method": "已有SyncNet评估器、S3FD检测器和本地权重；只做评估，不修片",
+      "device": "cuda",
+      "tracks": [
+        {
+          "track": "00000.mp4",
+          "offset_frames": -2,
+          "offset_ms": -80,
+          "distance": 8.654064178466797,
+          "confidence": 6.608733177185059
+        }
+      ],
+      "mean_confidence": 6.608733177185059,
+      "mean_offset_frames": -2.0,
+      "project_experience_gate": "confidence>=5且|offset|<=1帧；此经验线不是人物身份或视觉自然度认证",
+      "automatic_sync_gate_pass": false,
+      "models_downloaded": 0,
+      "work_directory": "D:\\xq_sync_20261201_8",
+      "limits": "分数受分辨率、发音与裁切影响；通过同步线不能证明脸部像原照或表情自然。"
+    },
+    "video_shift_frames": 2,
+    "after": {
+      "method": "已有SyncNet评估器、S3FD检测器和本地权重；只做评估，不修片",
+      "device": "cuda",
+      "tracks": [
+        {
+          "track": "00000.mp4",
+          "offset_frames": 0,
+          "offset_ms": 0,
+          "distance": 8.667510032653809,
+          "confidence": 6.579168319702148
+        }
+      ],
+      "mean_confidence": 6.579168319702148,
+      "mean_offset_frames": 0.0,
+      "project_experience_gate": "confidence>=5且|offset|<=1帧；此经验线不是人物身份或视觉自然度认证",
+      "automatic_sync_gate_pass": true,
+      "models_downloaded": 0,
+      "work_directory": "D:\\xq_sync_20261201_9",
+      "limits": "分数受分辨率、发音与裁切影响；通过同步线不能证明脸部像原照或表情自然。"
+    }
+  },
+  {
+    "chapter": 4,
+    "source": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\people\\chapter-04.mp4",
+    "synced": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\people\\chapter-04-synced.mp4",
+    "before": {
+      "method": "已有SyncNet评估器、S3FD检测器和本地权重；只做评估，不修片",
+      "device": "cuda",
+      "tracks": [
+        {
+          "track": "00000.mp4",
+          "offset_frames": -2,
+          "offset_ms": -80,
+          "distance": 8.125778198242188,
+          "confidence": 8.038965225219727
+        }
+      ],
+      "mean_confidence": 8.038965225219727,
+      "mean_offset_frames": -2.0,
+      "project_experience_gate": "confidence>=5且|offset|<=1帧；此经验线不是人物身份或视觉自然度认证",
+      "automatic_sync_gate_pass": false,
+      "models_downloaded": 0,
+      "work_directory": "D:\\xq_sync_20261201_10",
+      "limits": "分数受分辨率、发音与裁切影响；通过同步线不能证明脸部像原照或表情自然。"
+    },
+    "video_shift_frames": 2,
+    "after": {
+      "method": "已有SyncNet评估器、S3FD检测器和本地权重；只做评估，不修片",
+      "device": "cuda",
+      "tracks": [
+        {
+          "track": "00000.mp4",
+          "offset_frames": 0,
+          "offset_ms": 0,
+          "distance": 8.191600799560547,
+          "confidence": 7.991815567016602
+        }
+      ],
+      "mean_confidence": 7.991815567016602,
+      "mean_offset_frames": 0.0,
+      "project_experience_gate": "confidence>=5且|offset|<=1帧；此经验线不是人物身份或视觉自然度认证",
+      "automatic_sync_gate_pass": true,
+      "models_downloaded": 0,
+      "work_directory": "D:\\xq_sync_20261201_11",
+      "limits": "分数受分辨率、发音与裁切影响；通过同步线不能证明脸部像原照或表情自然。"
+    }
+  },
+  {
+    "chapter": 5,
+    "source": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\people\\chapter-05.mp4",
+    "synced": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\people\\chapter-05-synced.mp4",
+    "before": {
+      "method": "已有SyncNet评估器、S3FD检测器和本地权重；只做评估，不修片",
+      "device": "cuda",
+      "tracks": [
+        {
+          "track": "00000.mp4",
+          "offset_frames": -2,
+          "offset_ms": -80,
+          "distance": 8.656317710876465,
+          "confidence": 6.769144058227539
+        }
+      ],
+      "mean_confidence": 6.769144058227539,
+      "mean_offset_frames": -2.0,
+      "project_experience_gate": "confidence>=5且|offset|<=1帧；此经验线不是人物身份或视觉自然度认证",
+      "automatic_sync_gate_pass": false,
+      "models_downloaded": 0,
+      "work_directory": "D:\\xq_sync_20261201_12",
+      "limits": "分数受分辨率、发音与裁切影响；通过同步线不能证明脸部像原照或表情自然。"
+    },
+    "video_shift_frames": 2,
+    "after": {
+      "method": "已有SyncNet评估器、S3FD检测器和本地权重；只做评估，不修片",
+      "device": "cuda",
+      "tracks": [
+        {
+          "track": "00000.mp4",
+          "offset_frames": 0,
+          "offset_ms": 0,
+          "distance": 8.599810600280762,
+          "confidence": 6.799638748168945
+        }
+      ],
+      "mean_confidence": 6.799638748168945,
+      "mean_offset_frames": 0.0,
+      "project_experience_gate": "confidence>=5且|offset|<=1帧；此经验线不是人物身份或视觉自然度认证",
+      "automatic_sync_gate_pass": true,
+      "models_downloaded": 0,
+      "work_directory": "D:\\xq_sync_20261201_13",
+      "limits": "分数受分辨率、发音与裁切影响；通过同步线不能证明脸部像原照或表情自然。"
+    }
+  },
+  {
+    "chapter": 6,
+    "source": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\people\\chapter-06.mp4",
+    "synced": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\people\\chapter-06-synced.mp4",
+    "before": {
+      "method": "已有SyncNet评估器、S3FD检测器和本地权重；只做评估，不修片",
+      "device": "cuda",
+      "tracks": [
+        {
+          "track": "00000.mp4",
+          "offset_frames": -1,
+          "offset_ms": -40,
+          "distance": 7.6434197425842285,
+          "confidence": 7.854630947113037
+        }
+      ],
+      "mean_confidence": 7.854630947113037,
+      "mean_offset_frames": -1.0,
+      "project_experience_gate": "confidence>=5且|offset|<=1帧；此经验线不是人物身份或视觉自然度认证",
+      "automatic_sync_gate_pass": true,
+      "models_downloaded": 0,
+      "work_directory": "D:\\xq_sync_20261201_14",
+      "limits": "分数受分辨率、发音与裁切影响；通过同步线不能证明脸部像原照或表情自然。"
+    },
+    "video_shift_frames": 1,
+    "after": {
+      "method": "已有SyncNet评估器、S3FD检测器和本地权重；只做评估，不修片",
+      "device": "cuda",
+      "tracks": [
+        {
+          "track": "00000.mp4",
+          "offset_frames": 0,
+          "offset_ms": 0,
+          "distance": 7.656318187713623,
+          "confidence": 7.817809581756592
+        }
+      ],
+      "mean_confidence": 7.817809581756592,
+      "mean_offset_frames": 0.0,
+      "project_experience_gate": "confidence>=5且|offset|<=1帧；此经验线不是人物身份或视觉自然度认证",
+      "automatic_sync_gate_pass": true,
+      "models_downloaded": 0,
+      "work_directory": "D:\\xq_sync_20261201_15",
+      "limits": "分数受分辨率、发音与裁切影响；通过同步线不能证明脸部像原照或表情自然。"
+    }
+  },
+  {
+    "chapter": 7,
+    "source": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\people\\chapter-07.mp4",
+    "synced": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\people\\chapter-07-synced.mp4",
+    "before": {
+      "method": "已有SyncNet评估器、S3FD检测器和本地权重；只做评估，不修片",
+      "device": "cuda",
+      "tracks": [
+        {
+          "track": "00000.mp4",
+          "offset_frames": -2,
+          "offset_ms": -80,
+          "distance": 7.751804351806641,
+          "confidence": 7.8148393630981445
+        }
+      ],
+      "mean_confidence": 7.8148393630981445,
+      "mean_offset_frames": -2.0,
+      "project_experience_gate": "confidence>=5且|offset|<=1帧；此经验线不是人物身份或视觉自然度认证",
+      "automatic_sync_gate_pass": false,
+      "models_downloaded": 0,
+      "work_directory": "D:\\xq_sync_20261201_16",
+      "limits": "分数受分辨率、发音与裁切影响；通过同步线不能证明脸部像原照或表情自然。"
+    },
+    "video_shift_frames": 2,
+    "after": {
+      "method": "已有SyncNet评估器、S3FD检测器和本地权重；只做评估，不修片",
+      "device": "cuda",
+      "tracks": [
+        {
+          "track": "00000.mp4",
+          "offset_frames": 0,
+          "offset_ms": 0,
+          "distance": 7.694105625152588,
+          "confidence": 7.8698296546936035
+        }
+      ],
+      "mean_confidence": 7.8698296546936035,
+      "mean_offset_frames": 0.0,
+      "project_experience_gate": "confidence>=5且|offset|<=1帧；此经验线不是人物身份或视觉自然度认证",
+      "automatic_sync_gate_pass": true,
+      "models_downloaded": 0,
+      "work_directory": "D:\\xq_sync_20261201_17",
+      "limits": "分数受分辨率、发音与裁切影响；通过同步线不能证明脸部像原照或表情自然。"
+    }
+  },
+  {
+    "chapter": 8,
+    "source": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\people\\chapter-08.mp4",
+    "synced": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\people\\chapter-08-synced.mp4",
+    "before": {
+      "method": "已有SyncNet评估器、S3FD检测器和本地权重；只做评估，不修片",
+      "device": "cuda",
+      "tracks": [
+        {
+          "track": "00000.mp4",
+          "offset_frames": -2,
+          "offset_ms": -80,
+          "distance": 8.398260116577148,
+          "confidence": 6.947335243225098
+        }
+      ],
+      "mean_confidence": 6.947335243225098,
+      "mean_offset_frames": -2.0,
+      "project_experience_gate": "confidence>=5且|offset|<=1帧；此经验线不是人物身份或视觉自然度认证",
+      "automatic_sync_gate_pass": false,
+      "models_downloaded": 0,
+      "work_directory": "D:\\xq_sync_20261201_18",
+      "limits": "分数受分辨率、发音与裁切影响；通过同步线不能证明脸部像原照或表情自然。"
+    },
+    "video_shift_frames": 2,
+    "after": {
+      "method": "已有SyncNet评估器、S3FD检测器和本地权重；只做评估，不修片",
+      "device": "cuda",
+      "tracks": [
+        {
+          "track": "00000.mp4",
+          "offset_frames": 0,
+          "offset_ms": 0,
+          "distance": 8.354196548461914,
+          "confidence": 6.936877250671387
+        }
+      ],
+      "mean_confidence": 6.936877250671387,
+      "mean_offset_frames": 0.0,
+      "project_experience_gate": "confidence>=5且|offset|<=1帧；此经验线不是人物身份或视觉自然度认证",
+      "automatic_sync_gate_pass": true,
+      "models_downloaded": 0,
+      "work_directory": "D:\\xq_sync_20261201_19",
+      "limits": "分数受分辨率、发音与裁切影响；通过同步线不能证明脸部像原照或表情自然。"
+    }
+  }
+]

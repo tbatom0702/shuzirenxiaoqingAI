@@ -1,0 +1,268 @@
+{
+  "title": "小青·书房口播 V1.0",
+  "archive_id": "XQ-STUDY-V1.0-20261201",
+  "status": "用户确认的阶段基线",
+  "video_sha256": "cc2b4e52727cf2b684a172b1f81aa37e3a7218cdbf9e22672f23dbb62f0ec158",
+  "files": [
+    {
+      "path": "00_打开阅读_阶段定稿档案.html",
+      "bytes": 7204,
+      "sha256": "21004a3a92dae42ce6fa0dc4a7bbe3745b556101da937256cacefc34625cab37"
+    },
+    {
+      "path": "00_阶段定稿与制作流程.txt",
+      "bytes": 6280,
+      "sha256": "52f1191caf26322d5577c7f7dcd133ba282904178f76fbbfc4e56343dd9d675d"
+    },
+    {
+      "path": "01_定稿视频/小青_书房口播_V1.0_横屏_Serena_9p76秒.mp4",
+      "bytes": 2933334,
+      "sha256": "cc2b4e52727cf2b684a172b1f81aa37e3a7218cdbf9e22672f23dbb62f0ec158"
+    },
+    {
+      "path": "02_原照与四张表情参考/00_原始定妆照_最高基准.png",
+      "bytes": 2195896,
+      "sha256": "70ffc10c3ebd6b500da3155c4c19b34921cb8679ab4351027c140bc326831541"
+    },
+    {
+      "path": "02_原照与四张表情参考/01_自然闭口.png",
+      "bytes": 2080695,
+      "sha256": "159824bc905314e196d574b9d2062febd0c748cfa3f8311dff0afb5cd20e2575"
+    },
+    {
+      "path": "02_原照与四张表情参考/02_闭口微笑.png",
+      "bytes": 2092842,
+      "sha256": "a7818eda5ed715d66230587ea5eb93051eedf60a3fe3cafc2effc2125848b8f9"
+    },
+    {
+      "path": "02_原照与四张表情参考/04_说话小幅张口.png",
+      "bytes": 2091149,
+      "sha256": "8de5d04804ee1112d8d7df06e174a83ae723d98472fdf75cc63c80873749385b"
+    },
+    {
+      "path": "02_原照与四张表情参考/05_自然闭眼.png",
+      "bytes": 2063452,
+      "sha256": "3e71032844096890715ad79096ecdb8a1f874e17375aaabcee19739e3936456b"
+    },
+    {
+      "path": "03_实际横屏输入/closed_smile-1280x720.png",
+      "bytes": 1107611,
+      "sha256": "76c82eedd7b897b472160b15a4da45c8c7a1c19d2b6696525f2f0b54c3cc5bac"
+    },
+    {
+      "path": "03_实际横屏输入/neutral_closed-1280x720.png",
+      "bytes": 1106537,
+      "sha256": "8bf28b0ae955820ee52355694c636d137a7c8608c5d98c06459ac79b656916cd"
+    },
+    {
+      "path": "03_实际横屏输入/original_reference-1280x720.png",
+      "bytes": 1127226,
+      "sha256": "a201f5a2ddb273fc779d74cf5b7ba818bdd534eec230b5d3fa71459124c3c809"
+    },
+    {
+      "path": "03_实际横屏输入/small_speaking-1280x720.png",
+      "bytes": 1104983,
+      "sha256": "201da51c057e6b17b276507d4e06ae3709b7b544460dcfd38ab8dbfc9cc491cd"
+    },
+    {
+      "path": "03_实际横屏输入/soft_blink-1280x720.png",
+      "bytes": 1102276,
+      "sha256": "62188786eaab8153a1aacd9dc76e2e2c58cd6d57e440a27abe501b82afe7afb1"
+    },
+    {
+      "path": "04_配音/serena-demo-padded.wav",
+      "bytes": 468524,
+      "sha256": "89dccb7b9dfe9fc501d4c392ab4a90e5a8a2a5da69e81b3ad4555604ee78815e"
+    },
+    {
+      "path": "04_配音/serena-demo.wav",
+      "bytes": 464684,
+      "sha256": "2cf4fbbb9d9840530223d59118f414c850b6394491ff28a358919888e064e57f"
+    },
+    {
+      "path": "05_提示词与参数/generation-report.json",
+      "bytes": 2798,
+      "sha256": "6351c1931f9a9266489dadca082807e73995a28f461b1a873c5def1374247963"
+    },
+    {
+      "path": "05_提示词与参数/reference-consumption.json",
+      "bytes": 1995,
+      "sha256": "d1ec0220947b1dbdadadfa599dd38857b3d4d8f727f9a003bcb559fea4bff4b4"
+    },
+    {
+      "path": "05_提示词与参数/run-plan.json",
+      "bytes": 5366,
+      "sha256": "dbe10608adc01b7aa9334fff54570efc905fbcb074cb8a21c5a518a326019b42"
+    },
+    {
+      "path": "05_提示词与参数/sync-calibration.json",
+      "bytes": 641,
+      "sha256": "65b2768377c76cd19a5b2d1cbf34537888713a34cd3a2d00ef0a4905690055a9"
+    },
+    {
+      "path": "05_提示词与参数/task-settings.json",
+      "bytes": 2123,
+      "sha256": "f9fe4cf0cd1218eee5f770baad07364f783b1083b0ca46a5fe6572fcb2ea28a1"
+    },
+    {
+      "path": "05_提示词与参数/voice-plan.json",
+      "bytes": 208,
+      "sha256": "ab49fcd3f1682da8ffba2686830c80f0169b9e25e13f1e578c91dd27c5d18e4e"
+    },
+    {
+      "path": "05_提示词与参数/完整提示词定稿.txt",
+      "bytes": 3168,
+      "sha256": "baac9d1e4e38034c566b2cca5fbb4c7a8f63fc0b7df888ff375075766142bc6e"
+    },
+    {
+      "path": "05_提示词与参数/版本锁定.json",
+      "bytes": 4477,
+      "sha256": "87d5e2baf8a6fca864a55447f2cefc858ae51f82c2a490288bd8c50945907c1d"
+    },
+    {
+      "path": "05_提示词与参数/表情图_generation-manifest.json",
+      "bytes": 7972,
+      "sha256": "2ec8f8a187d10a7747e77e1010180ebab50e740fdeed0cdbd33dbb8a983be817"
+    },
+    {
+      "path": "05_提示词与参数/表情图_提示词与使用说明.txt",
+      "bytes": 7714,
+      "sha256": "d32347e3da6d27f0d6404cd14735e2d3419b46d6dc3c7bcd709f090b67090b67"
+    },
+    {
+      "path": "05_提示词与参数/表情图_逐张核对.json",
+      "bytes": 4502,
+      "sha256": "bf05eb86d071e759c4e1da42c407c3e60ae965cf7549a8478939a72681a46c5f"
+    },
+    {
+      "path": "06_评估记录/evaluation-chart.png",
+      "bytes": 301784,
+      "sha256": "f7740346a929b13864c420a7d9625e9abf336324309c8fd327ee0fd116da403b"
+    },
+    {
+      "path": "06_评估记录/evaluation.json",
+      "bytes": 8394,
+      "sha256": "2937916a3a1b1bb44d8c7f4388c8fdce15d9ae5e37e6d636bdf233443b7f87f4"
+    },
+    {
+      "path": "06_评估记录/frame-evaluation.csv",
+      "bytes": 93566,
+      "sha256": "1d97a77c5d82edb63c3d6698f55bbad4294bd969025c7212a80a8dca7b2a7e36"
+    },
+    {
+      "path": "06_评估记录/manual-review.json",
+      "bytes": 1255,
+      "sha256": "2db999d11453f270f13b80e074dce5f479588b09d461af82502f337f996dd87d"
+    },
+    {
+      "path": "06_评估记录/reference-frame-comparison.jpg",
+      "bytes": 1315498,
+      "sha256": "d575a1fec1618cb8439126382f324efcb4a78256db19b47c91e326cfd0271d9f"
+    },
+    {
+      "path": "06_评估记录/scene-contact.jpg",
+      "bytes": 294760,
+      "sha256": "72e0899bf07573631da764610be5e4e65cd05632af77163cd0f8e74dcf81720e"
+    },
+    {
+      "path": "06_评估记录/sync-final-evaluation.json",
+      "bytes": 737,
+      "sha256": "bdc2de537b8ab953ea6ffaeb051c372f30142b0c62c000c4c9d7a3823211303f"
+    },
+    {
+      "path": "06_评估记录/全部244帧对比/page-01.jpg",
+      "bytes": 319278,
+      "sha256": "ec3129cd0aa6c5d8ddd258db9e5042030ad6c5b330daaea6a72e65cf039bd100"
+    },
+    {
+      "path": "06_评估记录/全部244帧对比/page-02.jpg",
+      "bytes": 320468,
+      "sha256": "9b1825f8273c185fa039fc7824d17dee76b99d23a47ebd55f8923a23039373f3"
+    },
+    {
+      "path": "06_评估记录/全部244帧对比/page-03.jpg",
+      "bytes": 320323,
+      "sha256": "e0fd0094fdbf1c60fcc3283cfc5aae0577681ab93c74eea291c95cba7fc6934d"
+    },
+    {
+      "path": "06_评估记录/全部244帧对比/page-04.jpg",
+      "bytes": 320491,
+      "sha256": "8499dfbbd1ee8c6e4530fef7d7f4d1d7f33d1958aa32f611c5666ae844f61ed0"
+    },
+    {
+      "path": "06_评估记录/全部244帧对比/page-05.jpg",
+      "bytes": 321316,
+      "sha256": "4fd5a18fc3bc139b70455aeaf8479fef0ad90e056a9fadf0703cc633f6a9bda4"
+    },
+    {
+      "path": "06_评估记录/全部244帧对比/page-06.jpg",
+      "bytes": 318077,
+      "sha256": "881ed87d57674ecde7e9216682163c0a6047559adb9b2bf9ed78eace6d6bb50a"
+    },
+    {
+      "path": "06_评估记录/全部244帧对比/page-07.jpg",
+      "bytes": 321683,
+      "sha256": "410a92ff36b9e72f9120fd9d7b25994bee6c18bea85455d08ac72e5989ff94c6"
+    },
+    {
+      "path": "06_评估记录/全部244帧对比/page-08.jpg",
+      "bytes": 319440,
+      "sha256": "2465076b3ed6989457fe134422e3af8a6480f609b09790c95ef657d0df2734d5"
+    },
+    {
+      "path": "06_评估记录/全部244帧对比/page-09.jpg",
+      "bytes": 318148,
+      "sha256": "a5de6cf9198369e0a87d516fe3cc49e4e78b95767b4fb5824bfca72adfc207d0"
+    },
+    {
+      "path": "06_评估记录/全部244帧对比/page-10.jpg",
+      "bytes": 317126,
+      "sha256": "cb7649e8ab6d35297f9dbe8b8548d20ccb9dabd2b98b819b7f5dd14bbb472a4d"
+    },
+    {
+      "path": "06_评估记录/全部244帧对比/page-11.jpg",
+      "bytes": 103589,
+      "sha256": "3486fa7f73fdf104d632584527d2dccc843d8a24f6977885d14932034f6c05ca"
+    },
+    {
+      "path": "06_评估记录/自评报告.txt",
+      "bytes": 4524,
+      "sha256": "cfb226eeaa0127874659e9b58e44bdc28474ba7492d3caac95c6c3f1bc3d2e8c"
+    },
+    {
+      "path": "07_脚本快照/calibrate_sync.py",
+      "bytes": 1847,
+      "sha256": "947350323108ee8a58f36a66b2c3dfc90550791b9d177634fc0cd03f620d3a46"
+    },
+    {
+      "path": "07_脚本快照/evaluate.py",
+      "bytes": 14281,
+      "sha256": "23dd66df7683f47e982b1a0976ac1ca1f3d26c0fa6134e31894f093ec561584b"
+    },
+    {
+      "path": "07_脚本快照/evaluate_sync.py",
+      "bytes": 3459,
+      "sha256": "87c05f682b0cd26ef3a4424018804db003166cb3c0b89ec61e134a190300465c"
+    },
+    {
+      "path": "07_脚本快照/prepare.py",
+      "bytes": 5637,
+      "sha256": "c12bc4ec33298813404b6e82eefaeb97f9671b89c46295b028b92ed05bc9c7a9"
+    },
+    {
+      "path": "07_脚本快照/run_multi.py",
+      "bytes": 6170,
+      "sha256": "af9b827f7281fd24db6ad3a532569e50d2cd2355b27ed786fc6599c242a08cc5"
+    },
+    {
+      "path": "07_脚本快照/原skill_perform.py",
+      "bytes": 4171,
+      "sha256": "780d4b0a5ebaa06321e36511830c02eae802726b5b0c5f69b5df2c8bc17b60bc"
+    },
+    {
+      "path": "07_脚本快照/原skill_voice.py",
+      "bytes": 2972,
+      "sha256": "208a2a069fb230f5fb4dc0c081d4579e4f4ed6804b3f45680e039068b9874356"
+    }
+  ]
+}

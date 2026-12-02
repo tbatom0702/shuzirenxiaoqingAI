@@ -1,0 +1,18 @@
+[
+  {
+    "job": "opening",
+    "output": "D:\\数字人AI\\V2.0制作\\Codex入门_D1_20261201\\people\\opening.mp4",
+    "seconds": 13.64,
+    "audio_seconds": 13.64,
+    "raw_take": "D:\\数字人AI\\V2.0制作\\Codex入门_D1_20261201\\people\\raw\\2026-12-01-22h40m00s_seed2026_The same female presenter in a warm home study spe.mp4",
+    "all_four_refs_used": true
+  },
+  {
+    "job": "closing",
+    "output": "D:\\数字人AI\\V2.0制作\\Codex入门_D1_20261201\\people\\closing.mp4",
+    "seconds": 13.12,
+    "audio_seconds": 13.12,
+    "raw_take": "D:\\数字人AI\\V2.0制作\\Codex入门_D1_20261201\\people\\raw\\2026-12-01-22h55m02s_seed2026_The same female presenter in a warm home study spe.mp4",
+    "all_four_refs_used": true
+  }
+]

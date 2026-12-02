@@ -1,0 +1,31 @@
+{
+  "model_type": "infinitetalk",
+  "image_start": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-0.png",
+  "image_refs": [
+    "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-0.png",
+    "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-1.png",
+    "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-2.png",
+    "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png"
+  ],
+  "image_prompt_type": "S",
+  "video_prompt_type": "KI",
+  "audio_guide": "D:\\数字人AI\\V2.0制作\\Codex入门_D1_20261201\\audio\\chapter-03.wav",
+  "audio_prompt_type": "A",
+  "resolution": "512x512",
+  "video_length": "34.96s",
+  "sliding_window_size": 81,
+  "sliding_window_overlap": 9,
+  "sliding_window_discard_last_frames": 0,
+  "activated_loras": [
+    "Wan21_I2V_14B_lightx2v_cfg_step_distill_lora_rank64.safetensors"
+  ],
+  "loras_multipliers": "1",
+  "num_inference_steps": 4,
+  "guidance_phases": 1,
+  "guidance_scale": 1,
+  "alt_guidance_scale": 1,
+  "audio_guidance_scale": 1,
+  "seed": 2026,
+  "prompt": "The same female presenter speaks naturally to the viewer in a fixed head-and-shoulders portrait. Preserve the exact reference facial proportions, slender cheeks, natural jaw and chin, original eye size and mouth width, hairstyle and beige sweater. Gentle coordinated lip, jaw, cheek and eyebrow expression. Brief natural blinks followed by open eyes. Minimal head and shoulder movement, stable soft lighting and fixed camera. Keep the head centered with the original framing, no zoom or cuts.",
+  "negative_prompt": "different person, changing facial identity, rounder face, enlarged eyes, enlarged mouth, exaggerated facial expression, prolonged closed eyes, sudden face deformation, camera zoom, camera movement, scene cuts, abrupt transitions, flickering skin, enlarged face, excessive head motion, face moving out of frame"
+}

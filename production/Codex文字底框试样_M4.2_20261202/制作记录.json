@@ -1,0 +1,28 @@
+{
+  "version": "M4.2-demo",
+  "authorization": "按建议的执行处理",
+  "source_video": "D:\\数字人AI\\V2.0制作\\Codex可读性试样_M4_20261202\\小青_Codex_M4_可读性优化_demo.mp4",
+  "source_range": [
+    5.92,
+    22.52
+  ],
+  "duration": 16.6,
+  "frames": 415,
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 25,
+  "changes": [
+    "移除左侧整片遮罩，恢复自然书房背景",
+    "三项收获和结尾说明各有贴合文字的米白圆角框、轻影",
+    "主标题深炭色配浅描边；当前重点深陶土橙",
+    "字号、位置、人物表演、口型和原声保持"
+  ],
+  "models_generated": 0,
+  "models_downloaded": 0,
+  "mouth_repair_performed": false,
+  "output": "D:\\数字人AI\\V2.0制作\\Codex文字底框试样_M4.2_20261202\\小青_Codex_M4.2_文字独立底框_16秒样品.mp4",
+  "sha256": "023b9a0c7594f40a5303f00c6daa1c1098b7be67c54ebc0bc199fe80466eafcd",
+  "status": "pending_review"
+}

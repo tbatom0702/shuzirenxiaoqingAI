@@ -1,0 +1,31 @@
+{
+  "model_type": "infinitetalk",
+  "image_start": "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\neutral_closed-1280x720.png",
+  "image_refs": [
+    "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\neutral_closed-1280x720.png",
+    "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\small_speaking-1280x720.png",
+    "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\closed_smile-1280x720.png",
+    "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\soft_blink-1280x720.png"
+  ],
+  "image_prompt_type": "S",
+  "video_prompt_type": "KI",
+  "audio_guide": "D:\\数字人AI\\V2.0制作\\Codex入门_D1_20261201\\people\\opening.wav",
+  "audio_prompt_type": "A",
+  "resolution": "1280x720",
+  "video_length": "13.80s",
+  "sliding_window_size": 81,
+  "sliding_window_overlap": 9,
+  "sliding_window_discard_last_frames": 0,
+  "activated_loras": [
+    "Wan21_I2V_14B_lightx2v_cfg_step_distill_lora_rank64.safetensors"
+  ],
+  "loras_multipliers": "1",
+  "num_inference_steps": 4,
+  "guidance_phases": 1,
+  "guidance_scale": 1,
+  "alt_guidance_scale": 1,
+  "audio_guidance_scale": 1,
+  "seed": 2026,
+  "prompt": "The same female presenter in a warm home study speaks naturally to the viewer. Preserve the facial identity and proportions of the reference woman, with her original slender cheeks, natural jaw and chin, original eye size and mouth width. Gentle coordinated facial expressions, restrained lip and jaw motion, subtle eyebrow and cheek motion, brief natural blinks followed by open eyes. Small natural head and shoulder movements and minimal relaxed hand gestures. Medium waist-up shot, full head and hands visible, fixed camera, stable soft lighting, continuous movement with no scene cuts.",
+  "negative_prompt": "different person, changing facial identity, rounder face, enlarged eyes, enlarged mouth, exaggerated facial expression, prolonged closed eyes, sudden face deformation, camera zoom, camera movement, scene cuts, abrupt transitions, flickering skin"
+}

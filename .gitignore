@@ -1,0 +1,19 @@
+# 本机环境、模型、凭证与临时输出不归档
+.env
+.env.*
+!.env.example
+**/__pycache__/
+*.py[cod]
+.venv/
+venv/
+runtime/
+models/
+*.safetensors
+*.ckpt
+*.pth
+*.pt
+*.onnx
+*.log
+node_modules/
+.DS_Store
+Thumbs.db

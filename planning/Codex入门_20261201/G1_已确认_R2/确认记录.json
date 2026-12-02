@@ -1,0 +1,26 @@
+{
+  "gate": "G1",
+  "status": "confirmed",
+  "date": "2026-12-01",
+  "user_statement": "确认 R2 文案和素材计划",
+  "scope": "R2口播全文、Windows桌面端主线、约4—6分钟策划范围、待办清单示例及素材获取计划",
+  "confirmed_asset_files": [
+    {
+      "name": "02_官方调研与配置清单_R2.txt",
+      "sha256": "1e1c701f377731417d2d9ad7758f91e5901e2c58be1bb89737dea57d40458966",
+      "bytes": 6669
+    },
+    {
+      "name": "03_完整口播文案_R2.txt",
+      "sha256": "9ffdf64c2ac3a7cb3cdbbb667cfdf269284fc9f8309d18e1a78826814f7bba58",
+      "bytes": 3778
+    },
+    {
+      "name": "04_文案与来源_R2.json",
+      "sha256": "2f4be2735fed3abf06b7141670375ffdf3631dd4ba567ddd0c8bb5128375afb0",
+      "bytes": 6822
+    }
+  ],
+  "not_approved": "开始配音、人物视频生成、正式素材制作与录制；仍需G2确认",
+  "note": "素材计划获批不代表素材已经录齐；R2正文锁定，实质改稿须再确认。"
+}

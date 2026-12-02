@@ -1,0 +1,93 @@
+[
+  {
+    "chapter": 2,
+    "output": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\people\\chapter-02.mp4",
+    "frames": 748,
+    "seconds": 29.92,
+    "native_resolution": [
+      512,
+      512
+    ],
+    "raw_source": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\people\\raw\\2026-12-02-14h23m56s_seed2026_The same female presenter speaks naturally to the.mp4",
+    "audio_source": "D:\\数字人AI\\V2.0制作\\Codex入门_D1_20261201\\audio\\chapter-02.wav",
+    "reused": true
+  },
+  {
+    "chapter": 3,
+    "output": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\people\\chapter-03.mp4",
+    "frames": 870,
+    "seconds": 34.8,
+    "native_resolution": [
+      512,
+      512
+    ],
+    "raw_source": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\people\\raw\\2026-12-02-14h43m41s_seed2026_The same female presenter speaks naturally to the.mp4",
+    "audio_source": "D:\\数字人AI\\V2.0制作\\Codex入门_D1_20261201\\audio\\chapter-03.wav",
+    "memory_profile": "3.5"
+  },
+  {
+    "chapter": 4,
+    "output": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\people\\chapter-04.mp4",
+    "frames": 747,
+    "seconds": 29.88,
+    "native_resolution": [
+      512,
+      512
+    ],
+    "raw_source": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\people\\raw\\2026-12-02-14h54m48s_seed2026_The same female presenter speaks naturally to the.mp4",
+    "audio_source": "D:\\数字人AI\\V2.0制作\\Codex入门_D1_20261201\\audio\\chapter-04.wav",
+    "memory_profile": "3.5"
+  },
+  {
+    "chapter": 5,
+    "output": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\people\\chapter-05.mp4",
+    "frames": 807,
+    "seconds": 32.28,
+    "native_resolution": [
+      512,
+      512
+    ],
+    "raw_source": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\people\\raw\\2026-12-02-15h06m53s_seed2026_The same female presenter speaks naturally to the.mp4",
+    "audio_source": "D:\\数字人AI\\V2.0制作\\Codex入门_D1_20261201\\audio\\chapter-05.wav",
+    "memory_profile": "3.5"
+  },
+  {
+    "chapter": 6,
+    "output": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\people\\chapter-06.mp4",
+    "frames": 808,
+    "seconds": 32.32,
+    "native_resolution": [
+      512,
+      512
+    ],
+    "raw_source": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\people\\raw\\2026-12-02-15h18m48s_seed2026_The same female presenter speaks naturally to the.mp4",
+    "audio_source": "D:\\数字人AI\\V2.0制作\\Codex入门_D1_20261201\\audio\\chapter-06.wav",
+    "memory_profile": "3.5"
+  },
+  {
+    "chapter": 7,
+    "output": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\people\\chapter-07.mp4",
+    "frames": 759,
+    "seconds": 30.36,
+    "native_resolution": [
+      512,
+      512
+    ],
+    "raw_source": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\people\\raw\\2026-12-02-15h29m39s_seed2026_The same female presenter speaks naturally to the.mp4",
+    "audio_source": "D:\\数字人AI\\V2.0制作\\Codex入门_D1_20261201\\audio\\chapter-07.wav",
+    "memory_profile": "3.5"
+  },
+  {
+    "chapter": 8,
+    "output": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\people\\chapter-08.mp4",
+    "frames": 749,
+    "seconds": 29.96,
+    "native_resolution": [
+      512,
+      512
+    ],
+    "raw_source": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\people\\raw\\2026-12-02-15h40m39s_seed2026_The same female presenter speaks naturally to the.mp4",
+    "audio_source": "D:\\数字人AI\\V2.0制作\\Codex入门_D1_20261201\\audio\\chapter-08.wav",
+    "memory_profile": "3.5"
+  }
+]

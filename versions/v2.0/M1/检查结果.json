@@ -1,0 +1,32 @@
+{
+  "status": "PASSED",
+  "duration": 26.76,
+  "frames_decoded": 669,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 25,
+  "black_frames": [],
+  "avatar_source_comparison": {
+    "frames_checked": 669,
+    "mean_absolute_error_rgb8_mean": 2.137525999314404,
+    "mean_absolute_error_rgb8_max": 2.4482932090759277,
+    "meaning": "与已有对应口播源逐帧对照，误差仅针对合成保真；不证明源视频与定妆照完全一致。"
+  },
+  "content_frames_with_visible_change_ratio": 0.48952095808383234,
+  "animation_measurement_roi": [
+    430,
+    200,
+    1800,
+    850
+  ],
+  "audio_alignment": "对应源视频保持原顺序、原帧率、原长度；两段声音同顺序拼接，无循环或变速。",
+  "sha256": "5632552816b30be9f489444536476a56514b352f4b14654d002d8a5eb446296c",
+  "limits": [
+    "人物口型沿用D1校准结果，未新增人脸生成。",
+    "未完成独立逐字试听，原有专有名词发音仍待人工确认。",
+    "动态变化比率用于确认动效有实际渲染，不代表审美验收。",
+    "字幕保留原配音单元时间，句内未做逐字对齐。"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "output": "D:\\数字人AI\\V2.0制作\\Codex可读性试样_M4_20261202\\小青_Codex_M4_可读性优化_demo.mp4",
+  "duration": 43.68,
+  "frames": 1092,
+  "native_medium_resolution": [
+    1280,
+    720
+  ],
+  "canvas": [
+    1920,
+    1080
+  ],
+  "body_source_seconds": [
+    0,
+    9.6
+  ],
+  "avatar_layers_per_transition": 1,
+  "voice": "Serena",
+  "audio_speed": 1,
+  "models_downloaded": 0
+}

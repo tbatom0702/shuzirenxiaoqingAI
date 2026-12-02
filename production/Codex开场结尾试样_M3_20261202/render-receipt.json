@@ -1,0 +1,21 @@
+{
+  "output": "D:\\数字人AI\\V2.0制作\\Codex开场结尾试样_M3_20261202\\小青_Codex_M3_中景开场与格纸正文_demo.mp4",
+  "duration": 54.16,
+  "frames": 1354,
+  "native_medium_resolution": [
+    1280,
+    720
+  ],
+  "canvas": [
+    1920,
+    1080
+  ],
+  "body_source_seconds": [
+    0,
+    9.6
+  ],
+  "avatar_layers_per_transition": 1,
+  "voice": "Serena",
+  "audio_speed": 1,
+  "models_downloaded": 0
+}

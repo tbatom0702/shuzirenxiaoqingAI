@@ -1,0 +1,86 @@
+{
+  "版本": "小青·书房口播 V1.0",
+  "确认依据": "2026-12-01 用户确认“这一版样片还可以，先把这一版定稿”",
+  "阶段状态": "用户确认的阶段制作基线；保留已知细节偏差；不等于逐帧原貌完全一致认证",
+  "视频": {
+    "时长秒": 9.76,
+    "帧数": 244,
+    "帧率": 25,
+    "分辨率": "1280x720",
+    "横纵比": "16:9",
+    "编码": "H.264 / yuv420p / AAC",
+    "角色": "小青",
+    "音色": "Serena"
+  },
+  "视频实际设置": {
+    "model_type": "infinitetalk",
+    "image_start": "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\neutral_closed-1280x720.png",
+    "image_refs": [
+      "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\neutral_closed-1280x720.png",
+      "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\small_speaking-1280x720.png",
+      "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\closed_smile-1280x720.png",
+      "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\soft_blink-1280x720.png"
+    ],
+    "image_prompt_type": "S",
+    "video_prompt_type": "KI",
+    "audio_guide": "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\audio\\serena-demo.wav",
+    "audio_prompt_type": "A",
+    "resolution": "1280x720",
+    "video_length": "9.84s",
+    "sliding_window_size": 81,
+    "sliding_window_overlap": 9,
+    "sliding_window_discard_last_frames": 0,
+    "activated_loras": [
+      "Wan21_I2V_14B_lightx2v_cfg_step_distill_lora_rank64.safetensors"
+    ],
+    "loras_multipliers": "1",
+    "num_inference_steps": 4,
+    "guidance_phases": 1,
+    "guidance_scale": 1,
+    "alt_guidance_scale": 1,
+    "audio_guidance_scale": 1,
+    "seed": 2026,
+    "prompt": "The same female presenter in a warm home study speaks naturally to the viewer. Preserve the facial identity and proportions of the reference woman, with her original slender cheeks, natural jaw and chin, original eye size and mouth width. Gentle coordinated facial expressions, restrained lip and jaw motion, subtle eyebrow and cheek motion, brief natural blinks followed by open eyes. Small natural head and shoulder movements and minimal relaxed hand gestures. Medium waist-up shot, full head and hands visible, fixed camera, stable soft lighting, continuous movement with no scene cuts.",
+    "negative_prompt": "different person, changing facial identity, rounder face, enlarged eyes, enlarged mouth, exaggerated facial expression, prolonged closed eyes, sudden face deformation, camera zoom, camera movement, scene cuts, abrupt transitions, flickering skin"
+  },
+  "声音设置": {
+    "模型": "Qwen3-TTS-12Hz-1.7B-CustomVoice",
+    "speaker": "Serena",
+    "language": "Chinese",
+    "seed": 7,
+    "历史完整风格指令": "未单独留存，不能核实逐字原文",
+    "后续固定风格指令": "自然亲切的中文口播，语速自然，吐字清楚，按语意停顿，情绪平稳。",
+    "原始音频秒": 9.68,
+    "采样率": 24000
+  },
+  "运行环境": {
+    "WanGP提交": "f1fcb1e169d86abfcefe6aeb72cd670c25090456",
+    "视频Python": "D:/数字人AI/runtime/wangp-env/Scripts/python.exe",
+    "配音及评估Python": "D:/Hermes Project/数字人AI视频工作流/.venv/Scripts/python.exe",
+    "attention": "sage2",
+    "profile": 5,
+    "本轮新增模型下载": 0,
+    "模型权重": "保留在原本地目录，归档包不复制大模型"
+  },
+  "参考顺序": [
+    "neutral_closed",
+    "small_speaking",
+    "closed_smile",
+    "soft_blink"
+  ],
+  "参考模式": "每个滑动窗口顺序使用一张；不是四张同时联合身份约束；KI平滑过渡，保留上一窗口上下文",
+  "生成时长区别": "任务请求9.84秒用于时长余量；按完整9.68秒配音整理为242帧，再为同步加入开头2帧和末尾80ms静音，最终9.76秒244帧。",
+  "模型组成": [
+    "Wan图生视频主模型",
+    "InfiniteTalk单人音频驱动权重",
+    "Wan VAE",
+    "UMT5文本编码器",
+    "CLIP视觉编码器",
+    "Wav2Vec音频编码器",
+    "Lightx2v 4步LoRA",
+    "Qwen3-TTS CustomVoice",
+    "评估：InsightFace、S3FD及SyncNet"
+  ],
+  "原始工程目录": "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201",
+  "原始视频SHA256": "cc2b4e52727cf2b684a172b1f81aa37e3a7218cdbf9e22672f23dbb62f0ec158"
+}

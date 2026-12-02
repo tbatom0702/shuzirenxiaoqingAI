@@ -1,0 +1,24 @@
+{
+  "method": "整段固定增益对齐既有正文响度，保留语速、音高、句内轻重；真峰值预留至少1dB",
+  "target_LUFS": -24.0,
+  "measurements": [
+    {
+      "source": "D:\\数字人AI\\V2.0制作\\Codex可读性试样_M4_20261202\\audio\\intro.wav",
+      "LUFS": -25.9,
+      "true_peak_dBFS": -7.7,
+      "gain_dB": 1.8999999999999986
+    },
+    {
+      "source": "D:\\数字人AI\\V2.0制作\\Codex入门_D1_20261201\\audio\\chapter-03.wav",
+      "LUFS": -24.0,
+      "true_peak_dBFS": -7.0,
+      "gain_dB": 0.0
+    },
+    {
+      "source": "D:\\数字人AI\\V2.0制作\\Codex可读性试样_M4_20261202\\audio\\outro.wav",
+      "LUFS": -24.5,
+      "true_peak_dBFS": -6.0,
+      "gain_dB": 0.5
+    }
+  ]
+}

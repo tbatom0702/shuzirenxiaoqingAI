@@ -1,0 +1,82 @@
+[
+  {
+    "name": "intro-01",
+    "section": "intro",
+    "text": "大家好，我是小青。",
+    "start": 0,
+    "speech_end": 1.76,
+    "end": 1.88
+  },
+  {
+    "name": "intro-02",
+    "section": "intro",
+    "text": "第一次用 Codex，不知道从哪里开始？",
+    "start": 1.88,
+    "speech_end": 5.8,
+    "end": 5.92
+  },
+  {
+    "name": "intro-03",
+    "section": "intro",
+    "text": "这期我们从基础配置讲到实际任务，带你走完一次完整流程。",
+    "start": 5.92,
+    "speech_end": 10.24,
+    "end": 10.36
+  },
+  {
+    "name": "intro-04",
+    "section": "intro",
+    "text": "看完之后，你会知道基础配置该检查什么、任务需求怎么说清楚，以及它完成之后该怎么检查结果。",
+    "start": 10.36,
+    "speech_end": 19.08,
+    "end": 19.2
+  },
+  {
+    "name": "intro-05",
+    "section": "intro",
+    "text": "我们还会用一个小任务，把这些步骤实际串起来，让你看完就能跟着动手。",
+    "start": 19.2,
+    "speech_end": 25.12,
+    "end": 25.24
+  },
+  {
+    "name": "intro-06",
+    "section": "intro",
+    "text": "现在，我们先从基础配置开始。",
+    "start": 25.24,
+    "speech_end": 29.08,
+    "end": 29.2
+  },
+  {
+    "name": "outro-01",
+    "section": "outro",
+    "text": "先完成一个小任务，再逐步增加难度。",
+    "start": 0,
+    "speech_end": 4.0,
+    "end": 4.12
+  },
+  {
+    "name": "outro-02",
+    "section": "outro",
+    "text": "把目标说清楚，把结果检查好，你就迈出了使用 Codex 的第一步。",
+    "start": 4.12,
+    "speech_end": 9.32,
+    "end": 9.44
+  },
+  {
+    "name": "outro-03",
+    "section": "outro",
+    "text": "下期你们想看我讲解什么内容呢？评论区留言。",
+    "start": 9.44,
+    "speech_end": 12.96,
+    "end": 13.08
+  },
+  {
+    "name": "outro-04",
+    "section": "outro",
+    "text": "我是小青，我们下期见。",
+    "start": 13.08,
+    "speech_end": 15.24,
+    "end": 15.36
+  }
+]

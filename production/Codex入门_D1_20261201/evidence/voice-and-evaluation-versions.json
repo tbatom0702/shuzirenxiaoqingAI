@@ -1,0 +1,10 @@
+{
+  "torch": "2.11.0+cu128",
+  "qwen-tts": "0.1.1",
+  "transformers": "4.57.3",
+  "numpy": "2.2.6",
+  "pillow": "12.3.0",
+  "opencv-python": "5.1.0.95",
+  "onnxruntime": "1.32.0",
+  "insightface": "2.1"
+}

@@ -1,0 +1,13 @@
+{
+  "source": "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\xiaoqing-four-reference-demo.mp4",
+  "output": "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\xiaoqing-four-reference-demo-synced.mp4",
+  "source_offset_estimate_frames": -2,
+  "video_start_hold_frames": 2,
+  "video_delay_seconds": 0.08,
+  "original_generated_frames_preserved": true,
+  "audio_source_samples_preserved": true,
+  "audio_end_silence_samples": 1920,
+  "audio_rate": 24000,
+  "duration": 9.76,
+  "note": "只根据同步评估作时间校准，尚待复测；未改变人物几何、动作速度、配音文字或音高。"
+}

@@ -1,0 +1,120 @@
+{
+  "repo": "D:/数字人AI/runtime/WanGP-f1fcb1e169d86abfcefe6aeb72cd670c25090456",
+  "python": "D:/数字人AI/runtime/wangp-env/Scripts/python.exe",
+  "original_photo": "C:\\Users\\chaow\\Desktop\\数字人小青\\温馨居家书房里的讲解时刻.png",
+  "highest_reference": "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\original_reference-1280x720.png",
+  "references": [
+    "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\neutral_closed-1280x720.png",
+    "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\small_speaking-1280x720.png",
+    "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\closed_smile-1280x720.png",
+    "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\soft_blink-1280x720.png"
+  ],
+  "reference_labels": [
+    "neutral_closed",
+    "small_speaking",
+    "closed_smile",
+    "soft_blink"
+  ],
+  "reference_usage": "每个滑动窗口顺序使用一张；不是四张同时联合身份约束；KI平滑过渡，保留上一窗口上下文",
+  "resolution": "1280x720",
+  "audio": "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\audio\\serena-demo.wav",
+  "output": "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\xiaoqing-four-reference-demo.mp4",
+  "seed": 2026,
+  "prepared_images": [
+    {
+      "label": "original_reference",
+      "source": "D:\\数字人AI\\定妆照标准\\小青表情标准_初稿_20261130\\00_原始定妆照_最高基准.png",
+      "source_sha256": "70ffc10c3ebd6b500da3155c4c19b34921cb8679ab4351027c140bc326831541",
+      "prepared": "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\original_reference-1280x720.png",
+      "prepared_sha256": "a201f5a2ddb273fc779d74cf5b7ba818bdd534eec230b5d3fa71459124c3c809",
+      "crop": [
+        0,
+        0,
+        1122,
+        1240
+      ],
+      "scaled_size": [
+        623,
+        688
+      ],
+      "top_padding": 32,
+      "source_person_region": "人物内部为该张原图的等比重采样结果，人物轮廓处软边合成；背景人物已移除，不重绘五官"
+    },
+    {
+      "label": "neutral_closed",
+      "source": "D:\\数字人AI\\定妆照标准\\小青表情标准_初稿_20261130\\01_自然闭口.png",
+      "source_sha256": "159824bc905314e196d574b9d2062febd0c748cfa3f8311dff0afb5cd20e2575",
+      "prepared": "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\neutral_closed-1280x720.png",
+      "prepared_sha256": "8bf28b0ae955820ee52355694c636d137a7c8608c5d98c06459ac79b656916cd",
+      "crop": [
+        0,
+        0,
+        1122,
+        1240
+      ],
+      "scaled_size": [
+        623,
+        688
+      ],
+      "top_padding": 32,
+      "source_person_region": "人物内部为该张原图的等比重采样结果，人物轮廓处软边合成；背景人物已移除，不重绘五官"
+    },
+    {
+      "label": "small_speaking",
+      "source": "D:\\数字人AI\\定妆照标准\\小青表情标准_初稿_20261130\\04_说话小幅张口.png",
+      "source_sha256": "8de5d04804ee1112d8d7df06e174a83ae723d98472fdf75cc63c80873749385b",
+      "prepared": "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\small_speaking-1280x720.png",
+      "prepared_sha256": "201da51c057e6b17b276507d4e06ae3709b7b544460dcfd38ab8dbfc9cc491cd",
+      "crop": [
+        0,
+        0,
+        1122,
+        1240
+      ],
+      "scaled_size": [
+        623,
+        688
+      ],
+      "top_padding": 32,
+      "source_person_region": "人物内部为该张原图的等比重采样结果，人物轮廓处软边合成；背景人物已移除，不重绘五官"
+    },
+    {
+      "label": "closed_smile",
+      "source": "D:\\数字人AI\\定妆照标准\\小青表情标准_初稿_20261130\\02_闭口微笑.png",
+      "source_sha256": "a7818eda5ed715d66230587ea5eb93051eedf60a3fe3cafc2effc2125848b8f9",
+      "prepared": "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\closed_smile-1280x720.png",
+      "prepared_sha256": "76c82eedd7b897b472160b15a4da45c8c7a1c19d2b6696525f2f0b54c3cc5bac",
+      "crop": [
+        0,
+        0,
+        1122,
+        1240
+      ],
+      "scaled_size": [
+        623,
+        688
+      ],
+      "top_padding": 32,
+      "source_person_region": "人物内部为该张原图的等比重采样结果，人物轮廓处软边合成；背景人物已移除，不重绘五官"
+    },
+    {
+      "label": "soft_blink",
+      "source": "D:\\数字人AI\\定妆照标准\\小青表情标准_初稿_20261130\\05_自然闭眼.png",
+      "source_sha256": "3e71032844096890715ad79096ecdb8a1f874e17375aaabcee19739e3936456b",
+      "prepared": "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\soft_blink-1280x720.png",
+      "prepared_sha256": "62188786eaab8153a1aacd9dc76e2e2c58cd6d57e440a27abe501b82afe7afb1",
+      "crop": [
+        0,
+        0,
+        1122,
+        1240
+      ],
+      "scaled_size": [
+        623,
+        688
+      ],
+      "top_padding": 32,
+      "source_person_region": "人物内部为该张原图的等比重采样结果，人物轮廓处软边合成；背景人物已移除，不重绘五官"
+    }
+  ]
+}

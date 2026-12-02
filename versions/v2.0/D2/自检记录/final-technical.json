@@ -1,0 +1,25 @@
+{
+  "status": "PASSED",
+  "video": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\小青_Codex入门_V2.0-D2_动画完整版.mp4",
+  "duration": 246.28,
+  "frames": 6157,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 25,
+  "black_frames": [],
+  "audio_identical_to_D1": true,
+  "audio_packet_hash": "SHA256=967539aa567c98ab4f1f1c8e2cbe3a12db6d56ba72d8d6d309837459ff82b13c",
+  "avatar_frames_compared": 6157,
+  "avatar_source_error_rgb8_mean": 2.20711739481086,
+  "avatar_source_error_rgb8_max": 2.7096712589263916,
+  "manual_scene_samples": 51,
+  "sha256": "b10de597f2c891e38031c451765692bf8e73b4747f4f6025c9a6f4f30eb0a792",
+  "limits": [
+    "合成来源逐帧核验不证明生成的人脸与定妆照完全一致。",
+    "未完成独立全片逐字试听，沿用D1发音限制。",
+    "字幕按分句时间近似对齐。",
+    "登录与设置有图解，未形成完整客户端实际操作录屏。"
+  ]
+}

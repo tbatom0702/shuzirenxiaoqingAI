@@ -1,0 +1,13 @@
+{
+  "delivery_directory": "C:\\Users\\chaow\\Desktop\\数字人小青\\四图横屏样片_20261201",
+  "video": "C:\\Users\\chaow\\Desktop\\数字人小青\\四图横屏样片_20261201\\01_四图参考横屏样片_9p76秒.mp4",
+  "report": "C:\\Users\\chaow\\Desktop\\数字人小青\\四图横屏样片_20261201\\02_一致性自评报告.txt",
+  "comparison": "C:\\Users\\chaow\\Desktop\\数字人小青\\四图横屏样片_20261201\\03_原照与代表帧对比.jpg",
+  "video_sha256": "cc2b4e52727cf2b684a172b1f81aa37e3a7218cdbf9e22672f23dbb62f0ec158",
+  "source_photos_unchanged": true,
+  "original_audio_samples_preserved": true,
+  "technical_checks": "PASSED",
+  "strict_identity_acceptance": "未通过逐帧完全一致要求",
+  "frames": 244,
+  "duration": 9.76
+}

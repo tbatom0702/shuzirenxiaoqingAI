@@ -1,0 +1,240 @@
+{
+  "technical_checks": "PASSED",
+  "frames_evaluated": 242,
+  "duration": 9.68,
+  "native_resolution": [
+    1280,
+    720
+  ],
+  "all_four_references_actually_used": true,
+  "reference_pixel_checks": [
+    {
+      "window": 1,
+      "label": "neutral_closed",
+      "pixel_hash_matches_prepared": true
+    },
+    {
+      "window": 2,
+      "label": "small_speaking",
+      "pixel_hash_matches_prepared": true
+    },
+    {
+      "window": 3,
+      "label": "closed_smile",
+      "pixel_hash_matches_prepared": true
+    },
+    {
+      "window": 4,
+      "label": "soft_blink",
+      "pixel_hash_matches_prepared": true
+    }
+  ],
+  "reference_mode": "连续滑动窗口顺序参考；不是联合身份训练",
+  "face_detection_failures": [],
+  "statistics": {
+    "identity_to_original": {
+      "mean": 0.7049729287131759,
+      "min": 0.5091749429702759,
+      "max": 0.8607023358345032,
+      "p05": 0.562500250339508,
+      "p95": 0.8095854103565215
+    },
+    "best_expression_identity": {
+      "mean": 0.7444640415266526,
+      "min": 0.5376588106155396,
+      "max": 0.9429149627685547,
+      "p05": 0.6086249440908432,
+      "p95": 0.8609091818332673
+    },
+    "neighbor_identity": {
+      "mean": 0.9596465225062094,
+      "min": 0.8063291907310486,
+      "max": 1.0,
+      "p05": 0.9099915117025376,
+      "p95": 0.9869452565908432
+    },
+    "face_width_pixels": {
+      "mean": 130.898480880359,
+      "min": 128.7745361328125,
+      "max": 133.5819091796875,
+      "p05": 129.61676025390625,
+      "p95": 132.7118713378906
+    },
+    "eye_width_ratio": {
+      "mean": 0.39512440180482944,
+      "min": 0.3744027018547058,
+      "max": 0.42423707246780396,
+      "p05": 0.3842922568321228,
+      "p95": 0.41172798424959184
+    },
+    "mouth_width_ratio": {
+      "mean": 0.7519682687668761,
+      "min": 0.6363527178764343,
+      "max": 0.8324523568153381,
+      "p05": 0.6505168467760086,
+      "p95": 0.8157906800508499
+    },
+    "jaw_width_ratio": {
+      "mean": 2.1487525021734317,
+      "min": 2.0598340034484863,
+      "max": 2.250394821166992,
+      "p05": 2.093153345584869,
+      "p95": 2.2181353092193605
+    },
+    "eye_aspect_ratio": {
+      "mean": 0.33018208387469455,
+      "min": 0.2247660681605339,
+      "max": 0.4013291746377945,
+      "p05": 0.24800645783543587,
+      "p95": 0.380468513071537
+    },
+    "skin_texture_std": {
+      "mean": 2.9396976577348948,
+      "min": 2.407397747039795,
+      "max": 3.5445947647094727,
+      "p05": 2.620085299015045,
+      "p95": 3.2876618981361387
+    },
+    "skin_lab_mean_distance_to_original": {
+      "mean": 3.5236534584427663,
+      "min": 0.6269449343012015,
+      "max": 8.913081440092983,
+      "p05": 1.4499059807988262,
+      "p95": 7.071399104103258
+    },
+    "aligned_skin_frame_difference": {
+      "mean": 1.4733130870589797,
+      "min": 0.0,
+      "max": 3.9891566265060243,
+      "p05": 0.6834337349397591,
+      "p95": 2.841044176706827
+    }
+  },
+  "reference_ratios": {
+    "original_reference": {
+      "eye_width_ratio": 0.40315186977386475,
+      "mouth_width_ratio": 0.7784396409988403,
+      "jaw_width_ratio": 2.1835267543792725,
+      "eye_aspect_ratio": 0.3930954933166504,
+      "mouth_open_ratio": 0.13201133906841278
+    },
+    "neutral_closed": {
+      "eye_width_ratio": 0.40419355034828186,
+      "mouth_width_ratio": 0.7394489645957947,
+      "jaw_width_ratio": 2.1721160411834717,
+      "eye_aspect_ratio": 0.3805334270000458,
+      "mouth_open_ratio": 0.016589032486081123
+    },
+    "small_speaking": {
+      "eye_width_ratio": 0.4051826298236847,
+      "mouth_width_ratio": 0.7497681975364685,
+      "jaw_width_ratio": 2.192723512649536,
+      "eye_aspect_ratio": 0.3852101117372513,
+      "mouth_open_ratio": 0.13116680085659027
+    },
+    "closed_smile": {
+      "eye_width_ratio": 0.3966853618621826,
+      "mouth_width_ratio": 0.7947196364402771,
+      "jaw_width_ratio": 2.156865119934082,
+      "eye_aspect_ratio": 0.38647761940956116,
+      "mouth_open_ratio": 0.011097053065896034
+    },
+    "soft_blink": {
+      "eye_width_ratio": 0.42178866267204285,
+      "mouth_width_ratio": 0.807749330997467,
+      "jaw_width_ratio": 2.2348709106445312,
+      "eye_aspect_ratio": 0.20360307395458221,
+      "mouth_open_ratio": 0.14645633101463318
+    }
+  },
+  "regional_landmark_motion": {
+    "eyebrows": {
+      "median_pixels_per_frame": 0.5292835806351037,
+      "max_pixels_per_frame": 4.984671515032778
+    },
+    "cheeks_jaw": {
+      "median_pixels_per_frame": 0.9030552466751378,
+      "max_pixels_per_frame": 7.617559489530094
+    },
+    "mouth": {
+      "median_pixels_per_frame": 0.6825968225795499,
+      "max_pixels_per_frame": 5.6676328532041795
+    },
+    "eyes": {
+      "median_pixels_per_frame": 0.42867736991426636,
+      "max_pixels_per_frame": 4.359268534576659
+    }
+  },
+  "eye_closure_candidate_threshold": 0.2947234697639942,
+  "eye_closed_reference_ear": 0.20360307395458221,
+  "eyes_open_reference_ear": 0.3858438655734062,
+  "eye_closure_candidate_runs": [
+    {
+      "start_frame": 22,
+      "end_frame": 25,
+      "start_seconds": 0.88,
+      "duration_seconds": 0.16
+    },
+    {
+      "start_frame": 49,
+      "end_frame": 54,
+      "start_seconds": 1.96,
+      "duration_seconds": 0.24
+    },
+    {
+      "start_frame": 106,
+      "end_frame": 111,
+      "start_seconds": 4.24,
+      "duration_seconds": 0.24
+    },
+    {
+      "start_frame": 159,
+      "end_frame": 163,
+      "start_seconds": 6.36,
+      "duration_seconds": 0.2
+    },
+    {
+      "start_frame": 187,
+      "end_frame": 193,
+      "start_seconds": 7.48,
+      "duration_seconds": 0.28
+    },
+    {
+      "start_frame": 218,
+      "end_frame": 222,
+      "start_seconds": 8.72,
+      "duration_seconds": 0.2
+    }
+  ],
+  "window_boundaries": [
+    {
+      "boundary_frame": 81,
+      "seconds": 3.24,
+      "min_neighbor_identity": 0.9139649868011475,
+      "max_aligned_skin_change": 3.6401606425702813
+    },
+    {
+      "boundary_frame": 153,
+      "seconds": 6.12,
+      "min_neighbor_identity": 0.9795560836791992,
+      "max_aligned_skin_change": 3.0329317269076306
+    },
+    {
+      "boundary_frame": 225,
+      "seconds": 9.0,
+      "min_neighbor_identity": 0.909942626953125,
+      "max_aligned_skin_change": 2.2791164658634537
+    }
+  ],
+  "max_eye_center_step_pixels": 5.2209198398908825,
+  "max_eye_center_step_frame": 236,
+  "original_reference_skin_texture_std": 6.198445796966553,
+  "manual_review_pages": 11,
+  "manual_visual_acceptance": "待审阅全部逐帧图与场景图，未宣称原貌一致性通过",
+  "limits": [
+    "特征余弦不是相似百分比，也未设未经验证的身份合格线。",
+    "五点对齐后的像素和比例指标仍受姿态、表情、检测误差和分辨率影响。",
+    "闭眼时长指标是复查候选，不能单独判断自然度。",
+    "不保证每帧人脸与原照完全一致，也不能用文件完整性替代外观验收。"
+  ]
+}

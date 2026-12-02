@@ -1,0 +1,52 @@
+[
+  {
+    "name": "intro-01",
+    "section": "intro",
+    "text": "大家好，我是小青。"
+  },
+  {
+    "name": "intro-02",
+    "section": "intro",
+    "text": "第一次用 Codex，不知道从哪里开始？"
+  },
+  {
+    "name": "intro-03",
+    "section": "intro",
+    "text": "这期我们从基础配置讲到实际任务，带你走完一次完整流程。"
+  },
+  {
+    "name": "intro-04",
+    "section": "intro",
+    "text": "看完之后，你会知道基础配置该检查什么、任务需求怎么说清楚，以及它完成之后该怎么检查结果。"
+  },
+  {
+    "name": "intro-05",
+    "section": "intro",
+    "text": "我们还会用一个小任务，把这些步骤实际串起来，让你看完就能跟着动手。"
+  },
+  {
+    "name": "intro-06",
+    "section": "intro",
+    "text": "现在，我们先从基础配置开始。"
+  },
+  {
+    "name": "outro-01",
+    "section": "outro",
+    "text": "先完成一个小任务，再逐步增加难度。"
+  },
+  {
+    "name": "outro-02",
+    "section": "outro",
+    "text": "把目标说清楚，把结果检查好，你就迈出了使用 Codex 的第一步。"
+  },
+  {
+    "name": "outro-03",
+    "section": "outro",
+    "text": "下期你们想看我讲解什么内容呢？评论区留言。"
+  },
+  {
+    "name": "outro-04",
+    "section": "outro",
+    "text": "我是小青，我们下期见。"
+  }
+]

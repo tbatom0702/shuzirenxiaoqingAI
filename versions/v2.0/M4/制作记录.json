@@ -1,0 +1,27 @@
+{
+  "version": "M4-demo",
+  "authorization": "先按照你建议下下一版来调整看看",
+  "source_version": "M3",
+  "intro_original_seconds": 29.2,
+  "intro_seconds": 18.72,
+  "intro_source_ranges": [
+    [
+      0,
+      5.92
+    ],
+    [
+      10.36,
+      19.2
+    ],
+    [
+      25.24,
+      29.2
+    ]
+  ],
+  "intro_edit": "删除两句重复铺垫，保留问候、问题、三项收获和进入正文；完整句间原速剪辑，同步裁切人物",
+  "models_downloaded": 0,
+  "models_generated": 0,
+  "voice": "Serena，复用原声",
+  "publishing_authorized": false,
+  "status": "pending_demo_review"
+}

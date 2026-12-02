@@ -1,0 +1,27 @@
+{
+  "version": "M4.1-demo",
+  "authorization": "执行你的建议",
+  "source_video": "D:\\数字人AI\\V2.0制作\\Codex可读性试样_M4_20261202\\小青_Codex_M4_可读性优化_demo.mp4",
+  "source_range": [
+    5.92,
+    22.52
+  ],
+  "duration": 16.6,
+  "frames": 415,
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 25,
+  "changes": [
+    "左侧0—560像素维持235/255米白遮罩，560—700像素柔和淡出",
+    "重点色改为#964525，说明色改为#354039",
+    "字号、位置、人物表演、口型和原声保持"
+  ],
+  "models_generated": 0,
+  "models_downloaded": 0,
+  "mouth_repair_performed": false,
+  "output": "D:\\数字人AI\\V2.0制作\\Codex局部优化试样_M4.1_20261202\\小青_Codex_M4.1_左侧文字优化_16秒样品.mp4",
+  "sha256": "efd4a325b50fa8931acdda9f66e4415b58709812fad256f318af97dabd7997dc",
+  "status": "pending_review"
+}

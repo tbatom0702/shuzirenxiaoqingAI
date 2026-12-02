@@ -1,0 +1,14 @@
+{
+  "date":"2026-12-02",
+  "user_statement":"这版动作表现不错，请你扩展到整片。",
+  "approved_style":"M2",
+  "authorized_scope":"扩展M2动画至完整R2课程，补齐中段同步口播、合成、检查并交付D2初稿",
+  "script":"已确认R2，正文不变",
+  "voice":"Serena，复用D1完整音轨",
+  "portrait":"全程左下角300像素圆形口播，中段复用已有模型生成对应原配音口型",
+  "background":"保留M1/M2模糊书房背景",
+  "new_models_or_installations":false,
+  "G3":"pending_D2_review",
+  "G4":"pending",
+  "publishing_authorized":false
+}

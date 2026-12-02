@@ -1,0 +1,20 @@
+{
+  "method": "已有SyncNet评估器、S3FD检测器和本地权重；只做评估，不修片",
+  "device": "cuda",
+  "tracks": [
+    {
+      "track": "00000.mp4",
+      "offset_frames": -2,
+      "offset_ms": -80,
+      "distance": 8.398260116577148,
+      "confidence": 6.947335243225098
+    }
+  ],
+  "mean_confidence": 6.947335243225098,
+  "mean_offset_frames": -2.0,
+  "project_experience_gate": "confidence>=5且|offset|<=1帧；此经验线不是人物身份或视觉自然度认证",
+  "automatic_sync_gate_pass": false,
+  "models_downloaded": 0,
+  "work_directory": "D:\\xq_sync_20261201_18",
+  "limits": "分数受分辨率、发音与裁切影响；通过同步线不能证明脸部像原照或表情自然。"
+}

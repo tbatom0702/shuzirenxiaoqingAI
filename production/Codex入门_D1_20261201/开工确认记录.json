@@ -1,0 +1,10 @@
+{
+  "gate": "G2",
+  "status": "confirmed",
+  "user_statement": "确认按 P1 开始制作",
+  "date": "2026-12-01",
+  "scope": "按P1制作至V2.0-D1初稿，含示例项目、录制、配音、人物片段、字幕图解及检查",
+  "G3": "pending",
+  "G4": "pending",
+  "publishing_authorized": false
+}

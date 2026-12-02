@@ -1,0 +1,35 @@
+小青小规模表情标准｜候选初稿
+日期：2026-11-30
+
+唯一原始基准：C:/Users/chaow/Desktop/数字人小青/温馨居家书房里的讲解时刻.png
+原始基准SHA256：70ffc10c3ebd6b500da3155c4c19b34921cb8679ab4351027c140bc326831541
+
+文件：
+00 原始定妆照，最高基准，保留原文件。
+01 自然闭口：唇部放松闭合，不露齿。
+02 闭口微笑：唇部闭合，嘴角轻微上扬。
+03 轻微露齿微笑：直接复用原照，不重画已有表情。
+04 说话小幅张口：小幅自然开口，减弱笑意，不扩大嘴部。
+05 自然闭眼：轻闭双眼，保留原照嘴部表情。
+
+生成方式：内置image_gen。四张编辑图均独立以原照为输入，没有从另一张生成图继续派生。
+共同要求：保持人物身份、脸颊宽度、下颌与下巴、眼鼻嘴相对比例及皮肤质感；只做轻度表情变化；取景、头部姿态、光线、发型、服装、手势与背景尽量保持一致，不添加文字和水印。
+交付图片尺寸：1122×1402，与原照相同。面部总览只是固定取景裁切展示，不替代完整照片。
+
+核对：已逐张查看，未见明显脸型拉宽或五官错位；单人脸可检出。原照与露齿微笑副本的文件哈希一致。
+边界：四张生成图并非除表情外逐像素相同。闭口、张口、闭眼会改变检测和特征指标，不能把余弦分数当成相似百分比或合格证明。
+当前是候选初稿，待确认后才作为人物设计与逐帧验收的表情参考。原照始终优先于生成图，不自动把候选图用于人物训练或视频生成。本轮没有修改既有视频、下载本地模型或安装环境。
+
+以下为实际提交给内置image_gen的完整提示词：
+
+01_自然闭口
+Use case: identity-preserve. Asset type: a controlled facial-expression reference photograph for the same digital presenter. Input image 1 is the ONLY edit target and identity reference. Make a surgical expression-only edit to this exact photograph. Keep the identical woman and her facial identity, age, original slender cheek volume, cheekbone width, jaw contour, chin shape, eye size and spacing, nose shape, lip width, natural skin texture and skin tone. No beautification, no smoothing, no added facial fullness, no slimming. Keep camera angle, head orientation, gaze direction when eyes open, portrait 4:5 framing, original complete head and body to upper thighs, both hands and exact hand gestures, hairstyle, earrings, cream sweater, brown trousers/belt, bookcase, plants, desk, laptop, lamp and warm lighting unchanged. Do not recompose, zoom, change background, add text, labels, watermark or panels. Return one standalone full portrait photograph, not a grid. Change ONLY the expression described next; everything else must remain as close to the source photo as possible. Expression: natural neutral closed mouth, lips gently touching with no teeth visible, mouth corners relaxed, no frown, no pout, no pursing. Very subtle relaxation of the original smile. Keep original open eyes, eyebrows, nose, head pose and face outline unchanged. Do not make the face rounder or widen the jaw. Preserve the original lip width and lip thickness.
+
+02_闭口微笑
+Use case: identity-preserve. Asset type: a controlled facial-expression reference photograph for the same digital presenter. Input image 1 is the ONLY edit target and identity reference. Make a surgical expression-only edit to this exact photograph. Keep the identical woman and her facial identity, age, original slender cheek volume, cheekbone width, jaw contour, chin shape, eye size and spacing, nose shape, lip width, natural skin texture and skin tone. No beautification, no smoothing, no added facial fullness, no slimming. Keep camera angle, head orientation, gaze direction when eyes open, portrait 4:5 framing, original complete head and body to upper thighs, both hands and exact hand gestures, hairstyle, earrings, cream sweater, brown trousers/belt, bookcase, plants, desk, laptop, lamp and warm lighting unchanged. Do not recompose, zoom, change background, add text, labels, watermark or panels. Return one standalone full portrait photograph, not a grid. Change ONLY the expression described next; everything else must remain as close to the source photo as possible. Expression: a restrained warm closed-lip smile. Lips gently together, no teeth visible; only a tiny lift at the corners, with subtle natural muscle response. Keep the exact original eye size, open eyes, eyebrows and gaze; do not squint. Keep cheeks slender and jaw/chin contour unchanged; no inflated cheeks or wide grin. Preserve original lip width and lip thickness.
+
+04_说话小幅张口
+Use case: identity-preserve. Asset type: a controlled facial-expression reference photograph for the same digital presenter. Input image 1 is the ONLY edit target and identity reference. Make a surgical expression-only edit to this exact photograph. Keep the identical woman and her facial identity, age, original slender cheek volume, cheekbone width, jaw contour, chin shape, eye size and spacing, nose shape, lip width, natural skin texture and skin tone. No beautification, no smoothing, no added facial fullness, no slimming. Keep camera angle, head orientation, gaze direction when eyes open, portrait 4:5 framing, original complete head and body to upper thighs, both hands and exact hand gestures, hairstyle, earrings, cream sweater, brown trousers/belt, bookcase, plants, desk, laptop, lamp and warm lighting unchanged. Do not recompose, zoom, change background, add text, labels, watermark or panels. Return one standalone full portrait photograph, not a grid. Change ONLY the expression described next; everything else must remain as close to the source photo as possible. Expression: a small natural speaking mouth opening as in a quiet short 'ah', with only modest vertical lip separation, upper teeth subtly visible, relaxed cheeks, no broad grin and no large round O shape. Retain the original mouth width and lip thickness, with minimal jaw lowering. Keep the original open eyes, eyebrows, nose, gaze and head pose. No enlarged mouth, wider face, rounder cheeks or longer chin.
+
+05_自然闭眼
+Use case: identity-preserve. Asset type: a controlled facial-expression reference photograph for the same digital presenter. Input image 1 is the ONLY edit target and identity reference. Make a surgical expression-only edit to this exact photograph. Keep the identical woman and her facial identity, age, original slender cheek volume, cheekbone width, jaw contour, chin shape, eye size and spacing, nose shape, lip width, natural skin texture and skin tone. No beautification, no smoothing, no added facial fullness, no slimming. Keep camera angle, head orientation, gaze direction when eyes open, portrait 4:5 framing, original complete head and body to upper thighs, both hands and exact hand gestures, hairstyle, earrings, cream sweater, brown trousers/belt, bookcase, plants, desk, laptop, lamp and warm lighting unchanged. Do not recompose, zoom, change background, add text, labels, watermark or panels. Return one standalone full portrait photograph, not a grid. Change ONLY the expression described next; everything else must remain as close to the source photo as possible. Expression: a gentle natural blink, both eyes softly and fully closed. Relaxed upper eyelids and normal eyelashes, no squeezing, no squint-smile, no raised cheeks, no brow contraction. Keep the original slightly open gentle smiling mouth and teeth exactly as in the source, and keep the nose, cheeks, chin, head pose and face outline unchanged. Do not enlarge the eyelids or add double eyelash lines.

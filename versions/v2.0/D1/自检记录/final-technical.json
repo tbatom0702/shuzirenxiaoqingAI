@@ -1,0 +1,62 @@
+{
+  "technical_checks": "PASSED",
+  "video": "D:\\数字人AI\\V2.0制作\\Codex入门_D1_20261201\\小青_Codex入门_V2.0-D1.mp4",
+  "duration": 246.28,
+  "frames": 6157,
+  "frames_decoded": 6157,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 25,
+  "black_frames": [],
+  "audio_codec": "aac",
+  "audio_rate": "48000",
+  "sha256": "7408bdd73dd4a2f9869063c711af2eb79d6b19bf3bfb3b2f384c7a3ce274b73e",
+  "chapters": [
+    {
+      "chapter": 1,
+      "seconds": 0.0
+    },
+    {
+      "chapter": 2,
+      "seconds": 13.64
+    },
+    {
+      "chapter": 3,
+      "seconds": 43.56
+    },
+    {
+      "chapter": 4,
+      "seconds": 78.36
+    },
+    {
+      "chapter": 5,
+      "seconds": 108.24
+    },
+    {
+      "chapter": 6,
+      "seconds": 140.51999999999998
+    },
+    {
+      "chapter": 7,
+      "seconds": 172.83999999999997
+    },
+    {
+      "chapter": 8,
+      "seconds": 203.2
+    },
+    {
+      "chapter": 9,
+      "seconds": 233.16
+    }
+  ],
+  "manual_final_pages": 6,
+  "limits": [
+    "完整解码和无黑帧不能替代内容与自然度验收。",
+    "字幕按配音单元及字宽近似对齐，未使用逐字强制对齐。",
+    "音频未完成独立人工逐字试听，专有名词发音需重点确认。",
+    "只在开头和收尾有小青新口播，其余以图解和真实示例操作为主。",
+    "官方下载页403，客户端入口及设置未形成完整连续点击录屏。"
+  ]
+}

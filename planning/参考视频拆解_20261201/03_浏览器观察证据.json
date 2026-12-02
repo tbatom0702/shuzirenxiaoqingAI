@@ -1,0 +1,83 @@
+{
+  "reference": {
+    "url": "https://www.douyin.com/video/7713233894123801856",
+    "title": "谷歌反重力简单教程",
+    "author": "阿橙的AI实测笔记",
+    "duration_seconds_reported_by_player": 183.534,
+    "browser": "内置浏览器；用户登录后读取"
+  },
+  "coverage": "主要章节的代表画面、可见字幕与页面章节信息；非全片逐帧或完整视听验收",
+  "observations": [
+    {
+      "displayed_time": "00:01、00:05",
+      "type": "人物开场",
+      "observation": "男性数字人在暗色工作室正面讲解；画面左侧叠加两行主题字及关系提示。"
+    },
+    {
+      "displayed_time": "00:09",
+      "type": "关系图解",
+      "observation": "改为米白网格底，左右排列模型与桌面工具，用箭头表达配合关系。"
+    },
+    {
+      "displayed_time": "00:13",
+      "type": "问题分类",
+      "observation": "同一底板配两组问题标签和图标，先把使用障碍分类。"
+    },
+    {
+      "displayed_time": "00:20",
+      "type": "路线图",
+      "observation": "四个节点横向排列，突出当前步骤，预告教程路线。"
+    },
+    {
+      "displayed_time": "00:29、00:34、00:40",
+      "type": "安装选择",
+      "observation": "左侧软件界面示意，右侧系统或芯片说明；边框高亮与图标辅助定位。"
+    },
+    {
+      "displayed_time": "00:53、01:00",
+      "type": "登录排查",
+      "observation": "登录/条款界面示意加右侧问题提示或纵向步骤，保持共同版式。"
+    },
+    {
+      "displayed_time": "01:30",
+      "type": "汉化说明",
+      "observation": "大幅展示AI助手输入示意，顶部标题说明本步目标。"
+    },
+    {
+      "displayed_time": "01:40",
+      "type": "入口定位",
+      "observation": "输入框和模型选择入口局部放大，右侧写出操作位置。"
+    },
+    {
+      "displayed_time": "01:50、02:10",
+      "type": "能力比较",
+      "observation": "同一模型菜单放左侧，右侧替换模型名、概括、用途与手绘风图标。"
+    },
+    {
+      "displayed_time": "02:32",
+      "type": "编排说明",
+      "observation": "菜单和子菜单并排展示，右侧说明不同模型承担的分工。"
+    },
+    {
+      "displayed_time": "02:48",
+      "type": "总结",
+      "observation": "以任务到选项的映射卡收束，并在左下出现圆形人物小窗。"
+    },
+    {
+      "displayed_time": "02:59",
+      "type": "结束前提醒",
+      "observation": "回到菜单画面与提示文字，强调账号实际可用项目。"
+    }
+  ],
+  "excluded_observations": "拖动进度后出现加载图标或画面滞留的截图，不按播放器目标时间认定切镜。",
+  "not_verified": [
+    "完整逐字文案",
+    "精确切镜点与逐字字幕时间码",
+    "原声语速及重音",
+    "音乐、音效及混音",
+    "原片所用模型、剪辑软件、提示词与制作工程",
+    "软件演示及模型名称的真实性、时效性"
+  ],
+  "production_authorized": false,
+  "topic": "待用户回答；已发送主题选择问题"
+}

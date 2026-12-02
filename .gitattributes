@@ -1,0 +1,8 @@
+# 保留历史文件原始字节，避免换行转换导致来源哈希失配
+* -text
+*.mp4 binary
+*.m4a binary
+*.wav binary
+*.png binary
+*.jpg binary
+*.jpeg binary

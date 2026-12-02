@@ -1,0 +1,1588 @@
+{
+  "method": "M4原渲染与新渲染的相同帧、相同源素材在编码前比较；排除缩放过渡",
+  "frames_compared": 395,
+  "max_channel_difference": 0,
+  "details": [
+    {
+      "source_seconds": 5.92,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 5.96,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 6.0,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 6.04,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 6.08,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 6.12,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 6.16,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 6.2,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 6.24,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 6.28,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 6.32,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 6.36,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 6.4,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 6.44,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 6.48,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 6.52,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 6.56,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 6.6,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 6.64,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 6.68,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 6.72,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 6.76,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 6.8,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 6.84,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 6.88,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 6.92,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 6.96,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 7.0,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 7.04,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 7.08,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 7.12,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 7.16,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 7.2,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 7.24,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 7.28,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 7.32,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 7.36,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 7.4,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 7.44,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 7.48,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 7.52,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 7.56,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 7.6,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 7.64,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 7.68,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 7.72,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 7.76,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 7.8,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 7.84,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 7.88,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 7.92,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 7.96,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 8.0,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 8.04,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 8.08,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 8.12,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 8.16,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 8.2,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 8.24,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 8.28,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 8.32,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 8.36,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 8.4,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 8.44,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 8.48,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 8.52,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 8.56,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 8.6,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 8.64,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 8.68,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 8.72,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 8.76,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 8.8,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 8.84,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 8.88,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 8.92,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 8.96,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 9.0,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 9.04,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 9.08,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 9.12,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 9.16,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 9.2,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 9.24,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 9.28,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 9.32,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 9.36,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 9.4,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 9.44,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 9.48,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 9.52,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 9.56,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 9.6,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 9.64,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 9.68,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 9.72,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 9.76,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 9.8,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 9.84,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 9.88,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 9.92,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 9.96,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 10.0,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 10.04,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 10.08,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 10.12,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 10.16,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 10.2,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 10.24,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 10.28,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 10.32,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 10.36,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 10.4,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 10.44,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 10.48,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 10.52,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 10.56,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 10.6,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 10.64,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 10.68,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 10.72,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 10.76,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 10.8,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 10.84,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 10.88,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 10.92,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 10.96,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 11.0,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 11.04,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 11.08,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 11.12,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 11.16,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 11.2,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 11.24,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 11.28,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 11.32,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 11.36,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 11.4,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 11.44,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 11.48,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 11.52,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 11.56,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 11.6,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 11.64,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 11.68,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 11.72,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 11.76,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 11.8,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 11.84,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 11.88,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 11.92,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 11.96,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 12.0,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 12.04,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 12.08,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 12.12,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 12.16,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 12.2,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 12.24,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 12.28,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 12.32,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 12.36,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 12.4,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 12.44,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 12.48,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 12.52,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 12.56,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 12.6,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 12.64,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 12.68,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 12.72,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 12.76,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 12.8,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 12.84,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 12.88,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 12.92,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 12.96,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 13.0,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 13.04,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 13.08,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 13.12,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 13.16,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 13.2,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 13.24,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 13.28,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 13.32,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 13.36,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 13.4,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 13.44,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 13.48,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 13.52,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 13.56,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 13.6,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 13.64,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 13.68,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 13.72,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 13.76,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 13.8,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 13.84,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 13.88,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 13.92,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 13.96,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 14.0,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 14.04,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 14.08,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 14.12,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 14.16,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 14.2,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 14.24,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 14.28,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 14.32,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 14.36,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 14.4,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 14.44,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 14.48,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 14.52,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 14.56,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 14.6,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 14.64,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 14.68,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 14.72,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 14.76,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 14.8,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 14.84,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 14.88,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 14.92,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 14.96,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 15.0,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 15.04,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 15.08,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 15.12,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 15.16,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 15.2,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 15.24,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 15.28,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 15.32,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 15.36,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 15.4,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 15.44,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 15.48,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 15.52,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 15.56,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 15.6,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 15.64,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 15.68,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 15.72,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 15.76,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 15.8,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 15.84,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 15.88,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 15.92,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 15.96,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 16.0,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 16.04,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 16.08,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 16.12,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 16.16,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 16.2,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 16.24,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 16.28,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 16.32,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 16.36,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 16.4,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 16.44,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 16.48,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 16.52,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 16.56,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 16.6,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 16.64,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 16.68,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 16.72,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 16.76,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 16.8,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 16.84,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 16.88,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 16.92,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 16.96,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 17.0,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 17.04,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 17.08,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 17.12,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 17.16,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 17.2,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 17.24,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 17.28,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 17.32,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 17.36,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 17.4,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 17.44,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 17.48,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 17.52,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 17.56,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 17.6,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 17.64,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 17.68,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 17.72,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 17.76,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 17.8,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 17.84,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 17.88,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 18.72,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 18.76,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 18.8,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 18.84,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 18.88,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 18.92,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 18.96,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 19.0,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 19.04,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 19.08,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 19.12,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 19.16,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 19.2,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 19.24,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 19.28,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 19.32,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 19.36,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 19.4,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 19.44,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 19.48,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 19.52,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 19.56,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 19.6,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 19.64,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 19.68,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 19.72,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 19.76,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 19.8,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 19.84,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 19.88,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 19.92,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 19.96,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 20.0,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 20.04,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 20.08,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 20.12,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 20.16,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 20.2,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 20.24,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 20.28,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 20.32,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 20.36,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 20.4,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 20.44,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 20.48,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 20.52,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 20.56,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 20.6,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 20.64,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 20.68,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 20.72,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 20.76,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 20.8,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 20.84,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 20.88,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 20.92,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 20.96,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 21.0,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 21.04,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 21.08,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 21.12,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 21.16,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 21.2,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 21.24,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 21.28,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 21.32,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 21.36,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 21.4,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 21.44,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 21.48,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 21.52,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 21.56,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 21.6,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 21.64,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 21.68,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 21.72,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 21.76,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 21.8,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 21.84,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 21.88,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 21.92,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 21.96,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 22.0,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 22.04,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 22.08,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 22.12,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 22.16,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 22.2,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 22.24,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 22.28,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 22.32,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 22.36,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 22.4,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 22.44,
+      "max_channel_difference": 0
+    },
+    {
+      "source_seconds": 22.48,
+      "max_channel_difference": 0
+    }
+  ],
+  "limit": "证明本轮文字图层没有重画人物；不证明原人物与定妆照完全一致。"
+}

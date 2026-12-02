@@ -1,0 +1,94 @@
+{
+  "version": "M1",
+  "duration": 26.76,
+  "frames": 669,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "fps": 25,
+  "video": "D:\\数字人AI\\V2.0制作\\Codex动效试段_M1_20261202\\小青_Codex动效试段_M1_26秒.mp4",
+  "voice": "Serena",
+  "models_installed": 0,
+  "models_downloaded": 0,
+  "new_face_generation": false,
+  "source_clips": [
+    "D:\\数字人AI\\V2.0制作\\Codex入门_D1_20261201\\people\\opening-synced.mp4",
+    "D:\\数字人AI\\V2.0制作\\Codex入门_D1_20261201\\people\\closing-synced.mp4"
+  ],
+  "source_clip_sha256": {
+    "opening": "331390c218dc5446f15f6148b10646f63660d23d570f5de6d5bc83cba277072b",
+    "closing": "611e86868ea98da30347d73fc1be629da142aae58521665f6dbd7662d78aa512"
+  },
+  "portrait_crop_native": [
+    470,
+    12,
+    820,
+    362
+  ],
+  "portrait_circle_pixels": 300,
+  "caption_timing": "原有分句时间，长句按两行显示；非逐字强制对齐",
+  "limits": "复用真实对应配音的开场和收尾口播，未循环人物视频；用于动效风格验收，不是完整教程。",
+  "segments": [
+    {
+      "name": "c01-s001",
+      "chapter": 1,
+      "chapter_title": "01 开场",
+      "text": "Codex装好了，接下来该配什么，怎么让它真正做出东西？",
+      "local_index": 0,
+      "start": 0.0,
+      "speech_end": 4.88,
+      "end": 5.0,
+      "audio_seconds": 4.88,
+      "card": "D:\\数字人AI\\V2.0制作\\Codex入门_D1_20261201\\renders\\card-000.png"
+    },
+    {
+      "name": "c01-s002",
+      "chapter": 1,
+      "chapter_title": "01 开场",
+      "text": "今天小青用一个待办清单，把首次配置、提问、验收和常见问题串起来。",
+      "local_index": 1,
+      "start": 5.0,
+      "speech_end": 11.96,
+      "end": 12.08,
+      "audio_seconds": 6.96,
+      "card": "D:\\数字人AI\\V2.0制作\\Codex入门_D1_20261201\\renders\\card-001.png"
+    },
+    {
+      "name": "c01-s003",
+      "chapter": 1,
+      "chapter_title": "01 开场",
+      "text": "你可以边看边做。",
+      "local_index": 2,
+      "start": 12.08,
+      "speech_end": 13.52,
+      "end": 13.64,
+      "audio_seconds": 1.44,
+      "card": "D:\\数字人AI\\V2.0制作\\Codex入门_D1_20261201\\renders\\card-002.png"
+    },
+    {
+      "name": "c09-s050",
+      "chapter": 9,
+      "chapter_title": "09 收尾",
+      "text": "记住这个顺序：登录，选文件夹，检查模型、权限和环境，给清楚任务，再验收结果。",
+      "local_index": 0,
+      "start": 13.64,
+      "speech_end": 241.56,
+      "end": 22.16,
+      "audio_seconds": 8.4,
+      "card": "D:\\数字人AI\\V2.0制作\\Codex入门_D1_20261201\\renders\\card-049.png"
+    },
+    {
+      "name": "c09-s051",
+      "chapter": 9,
+      "chapter_title": "09 收尾",
+      "text": "你可以先用这个待办清单跑通一遍，再换成自己的项目。",
+      "local_index": 1,
+      "start": 22.16,
+      "speech_end": 246.16,
+      "end": 26.76,
+      "audio_seconds": 4.48,
+      "card": "D:\\数字人AI\\V2.0制作\\Codex入门_D1_20261201\\renders\\card-050.png"
+    }
+  ]
+}

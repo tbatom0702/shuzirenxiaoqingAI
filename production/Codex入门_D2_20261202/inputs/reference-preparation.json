@@ -1,0 +1,46 @@
+[
+  {
+    "source": "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\neutral_closed-1280x720.png",
+    "crop": [
+      470,
+      12,
+      820,
+      362
+    ],
+    "output": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-0.png",
+    "sha256": "a11e96cd567f950a9f5eaa64e3e2d95d29f228e6d32f3378c6e5c07eed862915"
+  },
+  {
+    "source": "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\small_speaking-1280x720.png",
+    "crop": [
+      470,
+      12,
+      820,
+      362
+    ],
+    "output": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-1.png",
+    "sha256": "045845f9a6a9c8458d84afd68b04d42083f7e37521ec3ac311486ce687a89cf4"
+  },
+  {
+    "source": "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\closed_smile-1280x720.png",
+    "crop": [
+      470,
+      12,
+      820,
+      362
+    ],
+    "output": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-2.png",
+    "sha256": "80194f7818e94aac195f5f0ba635d406c8827f133dfb760343c3f43f61cf0b27"
+  },
+  {
+    "source": "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\soft_blink-1280x720.png",
+    "crop": [
+      470,
+      12,
+      820,
+      362
+    ],
+    "output": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "sha256": "dee61bf8ed290a2520273fb1862530b15d79f0a1988c879157e04a7ec5ab4a22"
+  }
+]

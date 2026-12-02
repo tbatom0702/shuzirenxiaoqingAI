@@ -1,0 +1,91 @@
+{
+  "project": "小青V2.0",
+  "status": "awaiting_G3_D2",
+  "generation_authorized": true,
+  "fixed_identity": "小青V1.0",
+  "fixed_voice": "Serena",
+  "fixed_scene": "书房",
+  "reference_video_id": "7713233894123801856",
+  "reference_local_file": null,
+  "gates": [
+    {
+      "id": "G1",
+      "name": "素材与文案确认",
+      "status": "confirmed",
+      "version": "R2",
+      "user_statement": "确认 R2 文案和素材计划"
+    },
+    {
+      "id": "G2",
+      "name": "开始制作确认",
+      "status": "confirmed",
+      "version": "P1",
+      "user_statement": "确认按 P1 开始制作"
+    },
+    {
+      "id": "G3",
+      "name": "初稿确认",
+      "status": "pending"
+    },
+    {
+      "id": "G4",
+      "name": "定稿确认",
+      "status": "pending"
+    }
+  ],
+  "publishing_authorized": false,
+  "approval_rule": "确认绑定具体版本；未回复不视为同意；上游实质变更须重新确认",
+  "analysis_report": "04_参考片拆解与小青V2方案_R1.txt",
+  "topic_confirmation": "confirmed: Codex入门",
+  "g1_candidate": "D:\\数字人AI\\V2.0规划\\Codex入门_20261201\\00_打开阅读_Codex入门_R2.html",
+  "script_version": "R2",
+  "g1_approval_record": "D:\\数字人AI\\V2.0规划\\Codex入门_20261201\\G1_已确认_R2\\确认记录.json",
+  "g2_candidate": "D:\\数字人AI\\V2.0规划\\Codex入门_20261201\\00_打开阅读_开工确认P1.html",
+  "production_directory": "D:\\数字人AI\\V2.0制作\\Codex入门_D1_20261201",
+  "draft_delivery": {
+    "version": "V2.0-D1",
+    "date": "2026-12-01",
+    "video": "C:\\Users\\chaow\\Desktop\\数字人小青\\Codex入门_V2.0-D1_初稿_20261201\\小青_Codex入门_V2.0-D1.mp4",
+    "sha256": "7408bdd73dd4a2f9869063c711af2eb79d6b19bf3bfb3b2f384c7a3ce274b73e",
+    "production": "D:\\数字人AI\\V2.0制作\\Codex入门_D1_20261201",
+    "G1": "confirmed_R2",
+    "G2": "confirmed_P1",
+    "G3": "pending",
+    "G4": "pending",
+    "publishing_authorized": false,
+    "known_material_gap": true
+  },
+  "motion_trial": {
+    "version": "M2",
+    "date": "2026-12-02",
+    "delivery_video": "C:\\Users\\chaow\\Desktop\\数字人小青\\Codex动效试段_M2_20261202\\小青_Codex动效试段_M2_26秒.mp4",
+    "sha256": "014b265390ae3faf0d55954a795accab9bd788e2454f9bad6ccc1d12fd3250ee",
+    "status": "confirmed_for_full_extension",
+    "G3": "pending",
+    "G4": "pending",
+    "publishing_authorized": false,
+    "window_and_background": "preserved_from_M1"
+  },
+  "motion_trial_history": [
+    {
+      "version": "M1",
+      "date": "2026-12-02",
+      "delivery_video": "C:\\Users\\chaow\\Desktop\\数字人小青\\Codex动效试段_M1_20261202\\小青_Codex动效试段_M1_26秒.mp4",
+      "sha256": "5632552816b30be9f489444536476a56514b352f4b14654d002d8a5eb446296c",
+      "status": "awaiting_motion_style_review",
+      "G3": "pending",
+      "G4": "pending",
+      "publishing_authorized": false
+    }
+  ],
+  "D2_production": "D:/数字人AI/V2.0制作/Codex入门_D2_20261202",
+  "D2_delivery": {
+    "version": "V2.0-D2",
+    "delivery_video": "C:\\Users\\chaow\\Desktop\\数字人小青\\Codex入门_V2.0-D2_动画完整版_20261202\\小青_Codex入门_V2.0-D2_动画完整版.mp4",
+    "sha256": "b10de597f2c891e38031c451765692bf8e73b4747f4f6025c9a6f4f30eb0a792",
+    "M2_style": "confirmed",
+    "G3": "pending_D2_review",
+    "G4": "pending",
+    "publishing_authorized": false
+  }
+}

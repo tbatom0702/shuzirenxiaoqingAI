@@ -1,0 +1,29 @@
+﻿小青·书房口播 V1.0｜提示词定稿
+
+一、视频正向提示词（本版实际输入原文）
+The same female presenter in a warm home study speaks naturally to the viewer. Preserve the facial identity and proportions of the reference woman, with her original slender cheeks, natural jaw and chin, original eye size and mouth width. Gentle coordinated facial expressions, restrained lip and jaw motion, subtle eyebrow and cheek motion, brief natural blinks followed by open eyes. Small natural head and shoulder movements and minimal relaxed hand gestures. Medium waist-up shot, full head and hands visible, fixed camera, stable soft lighting, continuous movement with no scene cuts.
+
+中文含义：同一位女性在温馨居家书房自然讲解；保留原有偏纤细的脸颊、自然下颌和下巴、眼睛大小及嘴宽；口型与下巴动作适度，眉眼脸颊轻微联动；短暂自然眨眼后睁开；小幅头肩运动和少量放松手势；到腰部的中景，头部和双手完整，固定镜头，稳定柔光，连续动作，不切镜。
+中文仅用于理解，历史实际提交的是上面的英文。
+
+二、视频负向提示词（本版实际输入原文）
+different person, changing facial identity, rounder face, enlarged eyes, enlarged mouth, exaggerated facial expression, prolonged closed eyes, sudden face deformation, camera zoom, camera movement, scene cuts, abrupt transitions, flickering skin
+
+中文含义：避免换人、身份漂移、脸变圆、眼嘴放大、夸张表情、长时间闭眼、突然脸部变形、推拉镜头、移动镜头、切镜、突变与皮肤闪烁。
+
+三、配音正文（本版实际使用）
+大家好，我是小青。这是一段自然口播测试。请看看说话、微笑和眨眼时，我的脸型、五官和照片是否保持一致。
+
+四、配音固定标准
+模型：已有Qwen3-TTS-12Hz-1.7B-CustomVoice；speaker=Serena；language=Chinese；seed=7。
+后续配音统一使用的风格指令：自然亲切的中文口播，语速自然，吐字清楚，按语意停顿，情绪平稳。
+记录边界：本次配音的历史完整命令及--instruct逐字文本未单独留存。上述指令是根据已记录风格方向在本次归档中固定的后续标准，不冒充已核实的历史原文。已生成的Serena WAV原样保存，重用它即可保留本版声音，无需重新合成。
+Qwen-TTS只负责文字转配音，不接收视频的负向提示词。
+
+五、四张表情图的原始制作提示词
+完整原文另见同目录“表情图_提示词与使用说明.txt”。四张图此前均分别由原照编辑生成，没有图生图逐张串联。
+这一步已经完成，后续复用这四张归档照片，不必每条视频重新生成表情图。
+
+六、使用边界
+提示词提供方向，不能保证逐帧原貌锁定。参考照片、模型、实际脸部分辨率、动作幅度、参数与评估缺一不可。
+新文案只替换配音正文，先保持人像、四图顺序、Serena及视频参数不变。文案变长时须重新核验窗口与参考分配，不能把四图无限轮播或盲目套用。

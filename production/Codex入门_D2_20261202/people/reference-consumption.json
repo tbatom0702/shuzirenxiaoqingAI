@@ -1,0 +1,642 @@
+[
+  {
+    "chapter": 2,
+    "window": 1,
+    "reference_index": 0,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-0.png",
+    "pixel_sha256": "ac95989cf909a892e1d9d716938d7cbfd746774f694fcc887adf42788191447d",
+    "observed_at": 1796191925.1697793
+  },
+  {
+    "chapter": 2,
+    "window": 2,
+    "reference_index": 1,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-1.png",
+    "pixel_sha256": "68c67209530626a3161a42a218371d591d01bbc7ac9bee8c16f0e43f72f604f7",
+    "observed_at": 1796192001.0414822
+  },
+  {
+    "chapter": 2,
+    "window": 3,
+    "reference_index": 2,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-2.png",
+    "pixel_sha256": "6d5e7e8bb66af0ff10d9f98472cca5ae53cdcc308d24f4b547b9951c17a956ec",
+    "observed_at": 1796192058.2517817
+  },
+  {
+    "chapter": 2,
+    "window": 4,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796192117.4190207
+  },
+  {
+    "chapter": 2,
+    "window": 5,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796192180.7252977
+  },
+  {
+    "chapter": 2,
+    "window": 6,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796192253.1408587
+  },
+  {
+    "chapter": 2,
+    "window": 7,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796192312.4034445
+  },
+  {
+    "chapter": 2,
+    "window": 8,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796192377.7382567
+  },
+  {
+    "chapter": 2,
+    "window": 9,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796192444.0710492
+  },
+  {
+    "chapter": 2,
+    "window": 10,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796192511.9572427
+  },
+  {
+    "chapter": 2,
+    "window": 11,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796192571.2232308
+  },
+  {
+    "chapter": 3,
+    "window": 1,
+    "reference_index": 0,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-0.png",
+    "pixel_sha256": "ac95989cf909a892e1d9d716938d7cbfd746774f694fcc887adf42788191447d",
+    "observed_at": 1796193107.3276606
+  },
+  {
+    "chapter": 3,
+    "window": 2,
+    "reference_index": 1,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-1.png",
+    "pixel_sha256": "68c67209530626a3161a42a218371d591d01bbc7ac9bee8c16f0e43f72f604f7",
+    "observed_at": 1796193164.9042978
+  },
+  {
+    "chapter": 3,
+    "window": 3,
+    "reference_index": 2,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-2.png",
+    "pixel_sha256": "6d5e7e8bb66af0ff10d9f98472cca5ae53cdcc308d24f4b547b9951c17a956ec",
+    "observed_at": 1796193222.83771
+  },
+  {
+    "chapter": 3,
+    "window": 4,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796193284.5867898
+  },
+  {
+    "chapter": 3,
+    "window": 5,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796193343.38191
+  },
+  {
+    "chapter": 3,
+    "window": 6,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796193395.234616
+  },
+  {
+    "chapter": 3,
+    "window": 7,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796193457.501737
+  },
+  {
+    "chapter": 3,
+    "window": 8,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796193513.164469
+  },
+  {
+    "chapter": 3,
+    "window": 9,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796193584.0448542
+  },
+  {
+    "chapter": 3,
+    "window": 10,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796193641.2763364
+  },
+  {
+    "chapter": 3,
+    "window": 11,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796193700.4190335
+  },
+  {
+    "chapter": 3,
+    "window": 12,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796193760.6611502
+  },
+  {
+    "chapter": 4,
+    "window": 1,
+    "reference_index": 0,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-0.png",
+    "pixel_sha256": "ac95989cf909a892e1d9d716938d7cbfd746774f694fcc887adf42788191447d",
+    "observed_at": 1796193826.8036513
+  },
+  {
+    "chapter": 4,
+    "window": 2,
+    "reference_index": 1,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-1.png",
+    "pixel_sha256": "68c67209530626a3161a42a218371d591d01bbc7ac9bee8c16f0e43f72f604f7",
+    "observed_at": 1796193884.7691782
+  },
+  {
+    "chapter": 4,
+    "window": 3,
+    "reference_index": 2,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-2.png",
+    "pixel_sha256": "6d5e7e8bb66af0ff10d9f98472cca5ae53cdcc308d24f4b547b9951c17a956ec",
+    "observed_at": 1796193944.6328645
+  },
+  {
+    "chapter": 4,
+    "window": 4,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796194004.4474287
+  },
+  {
+    "chapter": 4,
+    "window": 5,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796194057.145227
+  },
+  {
+    "chapter": 4,
+    "window": 6,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796194114.9539661
+  },
+  {
+    "chapter": 4,
+    "window": 7,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796194176.8391507
+  },
+  {
+    "chapter": 4,
+    "window": 8,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796194239.2800982
+  },
+  {
+    "chapter": 4,
+    "window": 9,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796194307.4461622
+  },
+  {
+    "chapter": 4,
+    "window": 10,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796194367.4107301
+  },
+  {
+    "chapter": 4,
+    "window": 11,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796194434.862107
+  },
+  {
+    "chapter": 5,
+    "window": 1,
+    "reference_index": 0,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-0.png",
+    "pixel_sha256": "ac95989cf909a892e1d9d716938d7cbfd746774f694fcc887adf42788191447d",
+    "observed_at": 1796194492.9931543
+  },
+  {
+    "chapter": 5,
+    "window": 2,
+    "reference_index": 1,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-1.png",
+    "pixel_sha256": "68c67209530626a3161a42a218371d591d01bbc7ac9bee8c16f0e43f72f604f7",
+    "observed_at": 1796194555.5300183
+  },
+  {
+    "chapter": 5,
+    "window": 3,
+    "reference_index": 2,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-2.png",
+    "pixel_sha256": "6d5e7e8bb66af0ff10d9f98472cca5ae53cdcc308d24f4b547b9951c17a956ec",
+    "observed_at": 1796194619.8775845
+  },
+  {
+    "chapter": 5,
+    "window": 4,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796194683.388255
+  },
+  {
+    "chapter": 5,
+    "window": 5,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796194738.758964
+  },
+  {
+    "chapter": 5,
+    "window": 6,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796194799.0627432
+  },
+  {
+    "chapter": 5,
+    "window": 7,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796194864.0805337
+  },
+  {
+    "chapter": 5,
+    "window": 8,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796194914.75263
+  },
+  {
+    "chapter": 5,
+    "window": 9,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796194979.7686367
+  },
+  {
+    "chapter": 5,
+    "window": 10,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796195039.0171275
+  },
+  {
+    "chapter": 5,
+    "window": 11,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796195105.0097852
+  },
+  {
+    "chapter": 5,
+    "window": 12,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796195157.8973968
+  },
+  {
+    "chapter": 6,
+    "window": 1,
+    "reference_index": 0,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-0.png",
+    "pixel_sha256": "ac95989cf909a892e1d9d716938d7cbfd746774f694fcc887adf42788191447d",
+    "observed_at": 1796195219.4725246
+  },
+  {
+    "chapter": 6,
+    "window": 2,
+    "reference_index": 1,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-1.png",
+    "pixel_sha256": "68c67209530626a3161a42a218371d591d01bbc7ac9bee8c16f0e43f72f604f7",
+    "observed_at": 1796195283.333911
+  },
+  {
+    "chapter": 6,
+    "window": 3,
+    "reference_index": 2,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-2.png",
+    "pixel_sha256": "6d5e7e8bb66af0ff10d9f98472cca5ae53cdcc308d24f4b547b9951c17a956ec",
+    "observed_at": 1796195343.1880717
+  },
+  {
+    "chapter": 6,
+    "window": 4,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796195402.6018114
+  },
+  {
+    "chapter": 6,
+    "window": 5,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796195462.768317
+  },
+  {
+    "chapter": 6,
+    "window": 6,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796195517.4898715
+  },
+  {
+    "chapter": 6,
+    "window": 7,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796195575.8247995
+  },
+  {
+    "chapter": 6,
+    "window": 8,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796195634.5761921
+  },
+  {
+    "chapter": 6,
+    "window": 9,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796195697.3239806
+  },
+  {
+    "chapter": 6,
+    "window": 10,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796195755.3767166
+  },
+  {
+    "chapter": 6,
+    "window": 11,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796195812.574315
+  },
+  {
+    "chapter": 6,
+    "window": 12,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796195874.900498
+  },
+  {
+    "chapter": 7,
+    "window": 1,
+    "reference_index": 0,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-0.png",
+    "pixel_sha256": "ac95989cf909a892e1d9d716938d7cbfd746774f694fcc887adf42788191447d",
+    "observed_at": 1796195934.7794244
+  },
+  {
+    "chapter": 7,
+    "window": 2,
+    "reference_index": 1,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-1.png",
+    "pixel_sha256": "68c67209530626a3161a42a218371d591d01bbc7ac9bee8c16f0e43f72f604f7",
+    "observed_at": 1796195990.9694977
+  },
+  {
+    "chapter": 7,
+    "window": 3,
+    "reference_index": 2,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-2.png",
+    "pixel_sha256": "6d5e7e8bb66af0ff10d9f98472cca5ae53cdcc308d24f4b547b9951c17a956ec",
+    "observed_at": 1796196049.4839609
+  },
+  {
+    "chapter": 7,
+    "window": 4,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796196119.603352
+  },
+  {
+    "chapter": 7,
+    "window": 5,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796196178.637889
+  },
+  {
+    "chapter": 7,
+    "window": 6,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796196233.4469106
+  },
+  {
+    "chapter": 7,
+    "window": 7,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796196300.3810961
+  },
+  {
+    "chapter": 7,
+    "window": 8,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796196357.537773
+  },
+  {
+    "chapter": 7,
+    "window": 9,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796196411.012787
+  },
+  {
+    "chapter": 7,
+    "window": 10,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796196473.5346863
+  },
+  {
+    "chapter": 7,
+    "window": 11,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796196528.6332965
+  },
+  {
+    "chapter": 8,
+    "window": 1,
+    "reference_index": 0,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-0.png",
+    "pixel_sha256": "ac95989cf909a892e1d9d716938d7cbfd746774f694fcc887adf42788191447d",
+    "observed_at": 1796196584.918899
+  },
+  {
+    "chapter": 8,
+    "window": 2,
+    "reference_index": 1,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-1.png",
+    "pixel_sha256": "68c67209530626a3161a42a218371d591d01bbc7ac9bee8c16f0e43f72f604f7",
+    "observed_at": 1796196637.9705184
+  },
+  {
+    "chapter": 8,
+    "window": 3,
+    "reference_index": 2,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-2.png",
+    "pixel_sha256": "6d5e7e8bb66af0ff10d9f98472cca5ae53cdcc308d24f4b547b9951c17a956ec",
+    "observed_at": 1796196704.6918125
+  },
+  {
+    "chapter": 8,
+    "window": 4,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796196757.8291745
+  },
+  {
+    "chapter": 8,
+    "window": 5,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796196809.462748
+  },
+  {
+    "chapter": 8,
+    "window": 6,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796196872.026763
+  },
+  {
+    "chapter": 8,
+    "window": 7,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796196938.7443697
+  },
+  {
+    "chapter": 8,
+    "window": 8,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796196993.6301985
+  },
+  {
+    "chapter": 8,
+    "window": 9,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796197058.7880807
+  },
+  {
+    "chapter": 8,
+    "window": 10,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796197119.6200483
+  },
+  {
+    "chapter": 8,
+    "window": 11,
+    "reference_index": 3,
+    "reference": "D:\\数字人AI\\V2.0制作\\Codex入门_D2_20261202\\inputs\\portrait-3.png",
+    "pixel_sha256": "2ceba6479561b36b9531e8315e446652f3f0ea639bfe38a6f808cd66091d620e",
+    "observed_at": 1796197175.5625868
+  }
+]

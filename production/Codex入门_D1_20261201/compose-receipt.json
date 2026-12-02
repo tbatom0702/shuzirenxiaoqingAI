@@ -1,0 +1,14 @@
+{
+  "video": "D:\\数字人AI\\V2.0制作\\Codex入门_D1_20261201\\小青_Codex入门_V2.0-D1.mp4",
+  "duration": 246.28,
+  "canvas": [
+    1920,
+    1080
+  ],
+  "fps": 25,
+  "sha256": "7408bdd73dd4a2f9869063c711af2eb79d6b19bf3bfb3b2f384c7a3ce274b73e",
+  "status": "D1待自检与G3确认",
+  "music": false,
+  "actual_screen_recording": "assets/demo-live.mp4",
+  "known_material_gap": "官方下载页浏览器403，入口/模型/权限主要为官方资料图解，并非完整客户端点击录屏。"
+}

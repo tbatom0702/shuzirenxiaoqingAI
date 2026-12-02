@@ -1,0 +1,11 @@
+{
+  "references": [
+    "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\neutral_closed-1280x720.png",
+    "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\small_speaking-1280x720.png",
+    "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\closed_smile-1280x720.png",
+    "D:\\数字人AI\\数字人测试\\xiaoqing-fourref-20261201\\inputs-v2\\neutral_closed-1280x720.png"
+  ],
+  "selection": "顺序窗口：闭口、说话、微笑、闭口；第四窗口后沿用睁眼闭口图",
+  "reason": "不以闭眼照作为长段最后参考，仍使用原V1.0现有资产",
+  "joint_training": false
+}
